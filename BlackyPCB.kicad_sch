@@ -8030,7 +8030,7 @@
 		)
 		(uuid "6e6f54d8-f9dc-41f3-a637-ccab5abfa407")
 	)
-	(text "Pomiar prądu · OPAMP3"
+	(text "Pomiar prądu  OPAMP3"
 		(exclude_from_sim no)
 		(at 457.2 140.97 0)
 		(effects
@@ -8197,7 +8197,7 @@
 		)
 		(uuid "cb9d9e91-06c0-42bd-a206-cdaabe60ed27")
 	)
-	(text "Pomiar prądu · OPAMP2"
+	(text "Pomiar prądu  OPAMP2"
 		(exclude_from_sim no)
 		(at 365.76 140.97 0)
 		(effects
