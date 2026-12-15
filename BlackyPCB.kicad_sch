@@ -8055,17 +8055,6 @@
 		)
 		(uuid "80ee3039-57f7-4d0f-9b6f-02a9c8e82382")
 	)
-	(text "Wspólna masa pomiaru dla U, V i W."
-		(exclude_from_sim no)
-		(at 274.32 207.01 0)
-		(effects
-			(font
-				(size 1.28 1.28)
-			)
-			(justify left)
-		)
-		(uuid "81abc725-ca3e-4c22-aa3a-d8c9099e35a4")
-	)
 	(text "Faza W"
 		(exclude_from_sim no)
 		(at 455.93 30.48 0)
