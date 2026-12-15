@@ -8616,12 +8616,6 @@
 		(uuid "5157ef1a-5913-4a52-b4eb-8cd4fb3995f1")
 	)
 	(junction
-		(at 60.96 252.73)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "53326c92-150d-47b0-9424-9fc91224715e")
-	)
-	(junction
 		(at 539.75 82.55)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -9923,7 +9917,7 @@
 	)
 	(wire
 		(pts
-			(xy 45.72 240.03) (xy 45.72 245.11)
+			(xy 45.72 240.03) (xy 45.72 242.57)
 		)
 		(stroke
 			(width 0)
@@ -10160,16 +10154,6 @@
 			(type default)
 		)
 		(uuid "5c3adcd2-b82a-4738-a1b9-d7b0aa6cce2a")
-	)
-	(wire
-		(pts
-			(xy 60.96 250.19) (xy 60.96 252.73)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5c825fa8-4bb9-4a5b-bbe0-7b5721e35d6a")
 	)
 	(wire
 		(pts
@@ -11483,7 +11467,7 @@
 	)
 	(wire
 		(pts
-			(xy 60.96 240.03) (xy 60.96 245.11)
+			(xy 60.96 240.03) (xy 60.96 242.57)
 		)
 		(stroke
 			(width 0)
@@ -11693,7 +11677,7 @@
 	)
 	(wire
 		(pts
-			(xy 60.96 252.73) (xy 60.96 254)
+			(xy 60.96 250.19) (xy 60.96 254)
 		)
 		(stroke
 			(width 0)
@@ -12173,7 +12157,7 @@
 	)
 	(wire
 		(pts
-			(xy 45.72 252.73) (xy 45.72 254)
+			(xy 45.72 250.19) (xy 45.72 254)
 		)
 		(stroke
 			(width 0)
@@ -15124,7 +15108,7 @@
 	)
 	(symbol
 		(lib_id "Blacky:C_12p_C38523")
-		(at 45.72 248.92 0)
+		(at 45.72 246.38 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -15134,7 +15118,7 @@
 		(dnp no)
 		(uuid "2b7d5b86-38b2-4e0f-8555-d4a251ede0ca")
 		(property "Reference" "C20"
-			(at 41.91 247.65 0)
+			(at 41.91 245.11 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15145,7 +15129,7 @@
 			)
 		)
 		(property "Value" "12p"
-			(at 41.91 250.19 0)
+			(at 41.91 247.65 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15156,7 +15140,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 45.72 248.92 0)
+			(at 45.72 246.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15168,7 +15152,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 45.72 248.92 0)
+			(at 45.72 246.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15180,7 +15164,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 45.72 248.92 0)
+			(at 45.72 246.38 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15190,7 +15174,7 @@
 			)
 		)
 		(property "MPN" "CL10C120JB8NNNC"
-			(at 45.72 248.92 0)
+			(at 45.72 246.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15202,7 +15186,7 @@
 			)
 		)
 		(property "LCSC" "C38523"
-			(at 45.72 248.92 0)
+			(at 45.72 246.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15214,7 +15198,7 @@
 			)
 		)
 		(property "Supplier URL" "https://www.lcsc.com/product-detail/C38523.html"
-			(at 45.72 248.92 0)
+			(at 45.72 246.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20310,7 +20294,7 @@
 	)
 	(symbol
 		(lib_id "Blacky:C_12p_C38523")
-		(at 60.96 248.92 0)
+		(at 60.96 246.38 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -20320,7 +20304,7 @@
 		(dnp no)
 		(uuid "86b04e3e-0b6b-4556-90f8-fd39b0cf0cb0")
 		(property "Reference" "C21"
-			(at 64.77 247.65 0)
+			(at 64.77 245.11 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -20331,7 +20315,7 @@
 			)
 		)
 		(property "Value" "12p"
-			(at 64.77 250.19 0)
+			(at 64.77 247.65 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -20342,7 +20326,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 60.96 248.92 0)
+			(at 60.96 246.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20354,7 +20338,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 60.96 248.92 0)
+			(at 60.96 246.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20366,7 +20350,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 60.96 248.92 0)
+			(at 60.96 246.38 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -20376,7 +20360,7 @@
 			)
 		)
 		(property "MPN" "CL10C120JB8NNNC"
-			(at 60.96 248.92 0)
+			(at 60.96 246.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20388,7 +20372,7 @@
 			)
 		)
 		(property "LCSC" "C38523"
-			(at 60.96 248.92 0)
+			(at 60.96 246.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20400,7 +20384,7 @@
 			)
 		)
 		(property "Supplier URL" "https://www.lcsc.com/product-detail/C38523.html"
-			(at 60.96 248.92 0)
+			(at 60.96 246.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
