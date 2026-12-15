@@ -8051,17 +8051,6 @@
 		)
 		(uuid "357d59f1-0fa7-40e8-983a-7c19db03792e")
 	)
-	(text "[TARGET] Krótka pętla SW, D1 i C13."
-		(exclude_from_sim no)
-		(at 55.88 129.54 0)
-		(effects
-			(font
-				(size 1.5 1.5)
-			)
-			(justify left)
-		)
-		(uuid "4a2e3ec7-6994-41d5-bc6d-3ed8d00bcb69")
-	)
 	(text "11   UART   /   poziomy 3,3 V"
 		(exclude_from_sim no)
 		(at 146.05 250.19 0)
@@ -8344,17 +8333,6 @@
 			(justify left)
 		)
 		(uuid "cb9d9e91-06c0-42bd-a206-cdaabe60ed27")
-	)
-	(text "[TARGET] C17 przy VM układu U1. F1 zabezpiecza wejście zasilacza."
-		(exclude_from_sim no)
-		(at 20.32 77.47 0)
-		(effects
-			(font
-				(size 1.5 1.5)
-			)
-			(justify left)
-		)
-		(uuid "cbca08a1-6589-43a5-a76f-287fd2d2325f")
 	)
 	(text "POMIAR RÓŻNICOWY    /    OPAMP2"
 		(exclude_from_sim no)
