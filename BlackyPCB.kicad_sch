@@ -7883,19 +7883,6 @@
 		(uuid "95bdc46f-e826-426b-a0cf-8cd6d61c8cec")
 	)
 	(rectangle
-		(start 402.59 290.83)
-		(end 543.56 331.47)
-		(stroke
-			(width 0.55)
-			(type default)
-			(color 55 47 213 1)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "b90b6b74-4cc5-4ef2-bbfd-45f808a80129")
-	)
-	(rectangle
 		(start 269.24 290.83)
 		(end 392.43 331.47)
 		(stroke
@@ -7960,7 +7947,7 @@
 		)
 		(uuid "e8e7a0c8-a4ff-4fe0-8aa9-9f20c4f41cf7")
 	)
-	(text "TOR PRĄDOWY"
+	(text "Pomiar prądu"
 		(exclude_from_sim no)
 		(at 233.68 344.17 0)
 		(effects
@@ -7972,7 +7959,7 @@
 		)
 		(uuid "069d2446-65b4-4840-b58f-67b1aa8712f3")
 	)
-	(text "[TBD-MEASURE] Sprawdzić offset i zakłócenia pomiaru prądu przy przełączaniu faz."
+	(text "Sprawdź zakłócenia pomiaru przy pracy mostka."
 		(exclude_from_sim no)
 		(at 16.51 353.06 0)
 		(effects
@@ -7983,7 +7970,7 @@
 		)
 		(uuid "0b1a97bf-24cb-421b-897f-2a2806fe4ed4")
 	)
-	(text "WSKAZÓWKI DO PCB"
+	(text "Uwagi do PCB"
 		(exclude_from_sim no)
 		(at 16.51 344.17 0)
 		(effects
@@ -7995,18 +7982,7 @@
 		)
 		(uuid "1eaf48f4-285e-4f32-8ae4-d860c56ea097")
 	)
-	(text "R22 odniesiony do wspólnej masy GND."
-		(exclude_from_sim no)
-		(at 457.2 207.01 0)
-		(effects
-			(font
-				(size 1.28 1.28)
-			)
-			(justify left)
-		)
-		(uuid "21538a83-c067-4bad-82a1-03df09719544")
-	)
-	(text "03   Odsprzęganie   /   3,3 V"
+	(text "Odsprzęganie 3,3 V"
 		(exclude_from_sim no)
 		(at 19.05 148.59 0)
 		(effects
@@ -8018,40 +7994,7 @@
 		)
 		(uuid "227d0f31-06eb-47c1-8d41-7d239afcb78a")
 	)
-	(text "[TBD-MEASURE] Przepięcia VM przy zwalnianiu silnika."
-		(exclude_from_sim no)
-		(at 407.67 314.96 0)
-		(effects
-			(font
-				(size 1.5 1.5)
-			)
-			(justify left)
-		)
-		(uuid "23523919-6e00-4b04-afc6-8ab74bcb6e1c")
-	)
-	(text "[TARGET] Rozruch bez obciążenia. Szczegóły w Blacky.md."
-		(exclude_from_sim no)
-		(at 407.67 323.85 0)
-		(effects
-			(font
-				(size 1.5 1.5)
-			)
-			(justify left)
-		)
-		(uuid "2c9096c0-7e22-4488-ab87-29ecb5b0dfd9")
-	)
-	(text "[TARGET] 5 A RMS na fazę. Limit zasilacza ustalić osobno."
-		(exclude_from_sim no)
-		(at 407.67 306.07 0)
-		(effects
-			(font
-				(size 1.5 1.5)
-			)
-			(justify left)
-		)
-		(uuid "357d59f1-0fa7-40e8-983a-7c19db03792e")
-	)
-	(text "11   UART   /   poziomy 3,3 V"
+	(text "UART 3,3 V"
 		(exclude_from_sim no)
 		(at 146.05 250.19 0)
 		(effects
@@ -8063,7 +8006,7 @@
 		)
 		(uuid "5503ab3c-ec87-46ec-8877-fb2c2541a9dd")
 	)
-	(text "BLACKY    /    BLDC  12 V"
+	(text "Blacky · BLDC 12 V"
 		(exclude_from_sim no)
 		(at 15.24 16.51 0)
 		(effects
@@ -8075,7 +8018,7 @@
 		)
 		(uuid "5ec7b76a-33c1-4e56-91f2-c3195139a576")
 	)
-	(text "[TBD-MEASURE] Prąd fazowy i temperatura tranzystorów."
+	(text "Zmierz prąd faz i temperaturę MOSFET-ów."
 		(exclude_from_sim no)
 		(at 408.94 271.78 0)
 		(effects
@@ -8086,7 +8029,7 @@
 		)
 		(uuid "5f933b29-7f69-49af-a6dc-93e453c673d6")
 	)
-	(text "09   Półmostek i pomiar   /   faza V"
+	(text "Faza V"
 		(exclude_from_sim no)
 		(at 364.49 30.48 0)
 		(effects
@@ -8110,7 +8053,7 @@
 		)
 		(uuid "6c3a1266-1df5-4bf4-9e24-825e2673ce46")
 	)
-	(text "06   Napięcie magistrali, temperatura i próg VDS"
+	(text "VM, NTC i próg VDS"
 		(exclude_from_sim no)
 		(at 146.05 176.53 0)
 		(effects
@@ -8122,7 +8065,7 @@
 		)
 		(uuid "6e6f54d8-f9dc-41f3-a637-ccab5abfa407")
 	)
-	(text "POMIAR RÓŻNICOWY    /    OPAMP3"
+	(text "Pomiar prądu · OPAMP3"
 		(exclude_from_sim no)
 		(at 457.2 140.97 0)
 		(effects
@@ -8134,18 +8077,7 @@
 		)
 		(uuid "7435b171-c8c0-4b35-870e-8398036403ad")
 	)
-	(text "R20 odniesiony do wspólnej masy GND."
-		(exclude_from_sim no)
-		(at 365.76 207.01 0)
-		(effects
-			(font
-				(size 1.28 1.28)
-			)
-			(justify left)
-		)
-		(uuid "7a07e2d1-8e40-475a-be84-8d018a38fa7a")
-	)
-	(text "05   Sterownik i mikrokontroler"
+	(text "STSPIN32G4"
 		(exclude_from_sim no)
 		(at 146.05 30.48 0)
 		(effects
@@ -8157,7 +8089,7 @@
 		)
 		(uuid "7b04e0f8-8466-4c19-a514-3127473aa3f8")
 	)
-	(text "15   Wyjście trójfazowe   /   silnik BLDC"
+	(text "Silnik BLDC"
 		(exclude_from_sim no)
 		(at 406.4 229.87 0)
 		(effects
@@ -8169,7 +8101,7 @@
 		)
 		(uuid "7cc0f8f2-ae58-4175-a629-f4609fc3eae4")
 	)
-	(text "Rezonator HSE, reset i tryb rozruchu"
+	(text "HSE, reset i BOOT0"
 		(exclude_from_sim no)
 		(at 20.574 202.946 0)
 		(effects
@@ -8181,7 +8113,7 @@
 		)
 		(uuid "80ee3039-57f7-4d0f-9b6f-02a9c8e82382")
 	)
-	(text "R18 odniesiony do wspólnej masy GND."
+	(text "Wspólna masa pomiaru dla U, V i W."
 		(exclude_from_sim no)
 		(at 274.32 207.01 0)
 		(effects
@@ -8192,7 +8124,7 @@
 		)
 		(uuid "81abc725-ca3e-4c22-aa3a-d8c9099e35a4")
 	)
-	(text "10   Półmostek i pomiar   /   faza W"
+	(text "Faza W"
 		(exclude_from_sim no)
 		(at 455.93 30.48 0)
 		(effects
@@ -8228,19 +8160,7 @@
 		)
 		(uuid "903ebdba-9892-4485-b018-0fb161bfbfe9")
 	)
-	(text "16   Założenia do weryfikacji"
-		(exclude_from_sim no)
-		(at 406.4 295.91 0)
-		(effects
-			(font
-				(size 2 2)
-				(bold yes)
-			)
-			(justify left)
-		)
-		(uuid "949a39e5-5a78-4c02-a4c2-54b6cb0d6fc8")
-	)
-	(text "[TBD-MEASURE] Skalibrować offset i próg zabezpieczenia przed startem."
+	(text "Ustaw offset i próg zabezpieczenia przed startem."
 		(exclude_from_sim no)
 		(at 233.68 360.68 0)
 		(effects
@@ -8251,7 +8171,7 @@
 		)
 		(uuid "a26edf06-6aab-4652-a35e-243d74a043e4")
 	)
-	(text "[TARGET] Pary C3 / C7 oraz C4 / C8 przy VDDA i VREF+."
+	(text "C3 i C7 przy VDDA, C4 i C8 przy VREF+."
 		(exclude_from_sim no)
 		(at 48.26 185.42 0)
 		(effects
@@ -8262,7 +8182,7 @@
 		)
 		(uuid "a45ccc7e-c207-4dd3-9e6c-e19b3f638668")
 	)
-	(text "01   Wejście zasilania   /   12 V DC"
+	(text "Zasilanie 12 V"
 		(exclude_from_sim no)
 		(at 19.05 30.48 0)
 		(effects
@@ -8274,7 +8194,7 @@
 		)
 		(uuid "a972dfc3-08e5-431e-900b-5881bf1b9bcf")
 	)
-	(text "14   Sygnalizacja   /   PA8"
+	(text "LED stanu"
 		(exclude_from_sim no)
 		(at 273.05 295.91 0)
 		(effects
@@ -8286,7 +8206,7 @@
 		)
 		(uuid "aaf77c7e-88cb-43fc-b23c-0db4dd645757")
 	)
-	(text "08   Półmostek i pomiar   /   faza U"
+	(text "Faza U"
 		(exclude_from_sim no)
 		(at 273.05 30.48 0)
 		(effects
@@ -8298,7 +8218,7 @@
 		)
 		(uuid "add49350-8389-4763-ac06-8d36e74ae5dc")
 	)
-	(text "POMIAR RÓŻNICOWY    /    OPAMP1"
+	(text "Pomiar prądu · OPAMP1"
 		(exclude_from_sim no)
 		(at 274.32 140.97 0)
 		(effects
@@ -8310,7 +8230,7 @@
 		)
 		(uuid "b27b44dd-61c3-4230-875c-64c6b4a9fe1a")
 	)
-	(text "02   Przetwornica U1   /   VCC i REGIN"
+	(text "Przetwornica 8 V"
 		(exclude_from_sim no)
 		(at 19.05 95.25 0)
 		(effects
@@ -8322,7 +8242,7 @@
 		)
 		(uuid "c65974a6-fc98-4a0e-b734-d7b713d14b80")
 	)
-	(text "CAN   /   3,3 V"
+	(text "CAN 3,3 V"
 		(exclude_from_sim no)
 		(at 17.018 262.128 0)
 		(effects
@@ -8334,7 +8254,7 @@
 		)
 		(uuid "cb9d9e91-06c0-42bd-a206-cdaabe60ed27")
 	)
-	(text "POMIAR RÓŻNICOWY    /    OPAMP2"
+	(text "Pomiar prądu · OPAMP2"
 		(exclude_from_sim no)
 		(at 365.76 140.97 0)
 		(effects
@@ -8346,7 +8266,7 @@
 		)
 		(uuid "cd1fcfc1-e5bb-4ad4-ac1e-2c8d93d8000b")
 	)
-	(text "12   Wejście PWM   /   TIM2_CH1"
+	(text "Wejście PWM 3,3 V"
 		(exclude_from_sim no)
 		(at 146.05 298.45 0)
 		(effects
@@ -8358,7 +8278,7 @@
 		)
 		(uuid "d0249b96-813b-48d1-9f63-72ab5da6b2d2")
 	)
-	(text "[TARGET] VTref na J6.1 służy wyłącznie do odczytu napięcia."
+	(text "J6.1 to VTref. Zasil płytkę przez J1."
 		(exclude_from_sim no)
 		(at 274.32 271.78 0)
 		(effects
@@ -8381,7 +8301,7 @@
 		)
 		(uuid "d57d0d03-1cdb-4ad6-b816-2ac58b854498")
 	)
-	(text "[TARGET] 12 V → 2,11 V na PA0. SCREF ≈ 0,29 V. NTC przy mostku."
+	(text "PA0 ≈ 2,11 V przy VM = 12 V. SCREF ≈ 0,29 V."
 		(exclude_from_sim no)
 		(at 147.32 234.95 0)
 		(effects
@@ -8392,7 +8312,7 @@
 		)
 		(uuid "da7f6b7f-ae17-41d7-bc3f-ef2b794d90e2")
 	)
-	(text "13   Programowanie i debugowanie   /   SWD"
+	(text "Programowanie SWD"
 		(exclude_from_sim no)
 		(at 273.05 229.87 0)
 		(effects
@@ -8404,7 +8324,7 @@
 		)
 		(uuid "db171840-115f-4f3a-b97e-fcf1ed1bb068")
 	)
-	(text "[TARGET] C9–C11 przy pinach BOOT i OUT. C14–C16 przy półmostkach. Zapewnić ciągłą płaszczyznę odniesienia."
+	(text "C9–C11 blisko BOOT i OUT, C14–C16 przy półmostkach."
 		(exclude_from_sim no)
 		(at 16.51 360.68 0)
 		(effects
@@ -8415,7 +8335,7 @@
 		)
 		(uuid "e7dd19f3-3cd0-4764-92db-7a25bf7685e4")
 	)
-	(text "[TARGET] Punkt zerowy 1,306 V. Czułość nominalna 93 mV/A."
+	(text "Zero 1,306 V · 93 mV/A nominalnie"
 		(exclude_from_sim no)
 		(at 233.68 353.06 0)
 		(effects
