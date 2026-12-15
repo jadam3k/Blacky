@@ -7873,9 +7873,9 @@
 		(start 15.24 278.13)
 		(end 128.27 367.03)
 		(stroke
-			(width 0.18)
-			(type default)
-			(color 94 128 144 1)
+			(width 0.3556)
+			(type solid)
+			(color 37 32 144 1)
 		)
 		(fill
 			(type none)
@@ -8217,7 +8217,7 @@
 	)
 	(text "J3    1 CANH     2 CANL     3 GND"
 		(exclude_from_sim no)
-		(at 20.32 359.41 0)
+		(at 20.828 342.9 0)
 		(effects
 			(font
 				(size 1.45 1.45)
