@@ -1,0 +1,31 @@
+﻿LCSC Part #,Designator,Quantity,MPN,Value,Package,Symbol,Function,Footprint,Source,Status
+C7434864,U1,1,STSPIN32G4,STSPIN32G4,VFQFPN-64(9x9),Blacky:U_STSPIN32G4_C7434864,Controller,lcsc_footprints:C7434864_VFQFPN-64_L9_0-W9_0-P0_50-TL-EP4_0,https://www.lcsc.com/product-detail/C7434864.html,DRAFT
+C12084,U2,1,SN65HVD230DR,SN65HVD230DR,SOIC-8,Blacky:U_SN65HVD230DR_C12084,Classical_CAN,Package_SO:SOIC-8_3.9x4.9mm_P1.27mm,https://www.lcsc.com/product-detail/C12084.html,DRAFT
+C74384,"Q1,Q2,Q3,Q4,Q5,Q6",6,AON7418,AON7418,DFN-8(3x3),Blacky:Q_AON7418_C74384,Three_half_bridges,lcsc_footprints:C74384_PDFN-8_L3_3-W3_3-P0_65-BL,https://www.lcsc.com/product-detail/C74384.html,DRAFT
+C2903482,"R1,R2,R3",3,HoJLR2512-3W-5mR-1%,5mR,2512,Blacky:R_5mR_C2903482,Phase_shunts,Resistor_SMD:R_2512_6332Metric,https://www.lcsc.com/product-detail/C2903482.html,DRAFT
+C22859,"R4,R5,R6,R7,R8,R9",6,0603WAF100JT5E,10R,0603,Blacky:R_10R_C22859,Gate_series,Resistor_SMD:R_0603_1608Metric,https://www.lcsc.com/product-detail/C22859.html,DRAFT
+C25803,"R10,R11,R12,R13,R14,R15,R16,R34,R40",9,0603WAF1003T5E,100k,0603,Blacky:R_100k_C25803,Gate_pulldowns_6_reset_1 + SCREF_top + BOOT0_pulldown,Resistor_SMD:R_0603_1608Metric,https://www.lcsc.com/product-detail/C25803.html,DRAFT
+C21190,"R17,R18,R19,R20,R21,R22,R39",7,0603WAF1001T5E,1k,0603,Blacky:R_1k_C21190,Sense_inputs + Status_LED,Resistor_SMD:R_0603_1608Metric,https://www.lcsc.com/product-detail/C21190.html,DRAFT
+C25810,"R23,R25,R27",3,0603WAF1802T5E,18k,0603,Blacky:R_18k_C25810,Feedback,Resistor_SMD:R_0603_1608Metric,https://www.lcsc.com/product-detail/C25810.html,DRAFT
+C25819,"R24,R26,R28,R29",4,0603WAF4702T5E,47k,0603,Blacky:R_47k_C25819,Sense_bias_3_VM_top_1,Resistor_SMD:R_0603_1608Metric,https://www.lcsc.com/product-detail/C25819.html,DRAFT
+C25804,"R30,R31,R32,R33",4,0603WAF1002T5E,10k,0603,Blacky:R_10k_C25804,VM_bottom_NTC_bias_PWM_pulldown_SCREF_bottom,Resistor_SMD:R_0603_1608Metric,https://www.lcsc.com/product-detail/C25804.html,DRAFT
+C22775,"R35,R36,R37",3,0603WAF1000T5E,100R,0603,Blacky:R_100R_C22775,UART_TX_RX_PWM,Resistor_SMD:R_0603_1608Metric,https://www.lcsc.com/product-detail/C22775.html,DRAFT
+C22787,R38,1,0603WAF1200T5E,120R,0603,Blacky:R_120R_C22787,CAN_termination_optional,Resistor_SMD:R_0603_1608Metric,https://www.lcsc.com/product-detail/C22787.html,DRAFT
+C13564,RT1,1,NCP18XH103F03RB,10k,0603,Blacky:RT_10k_C13564,PCB_temperature,Resistor_SMD:R_0603_1608Metric,https://www.lcsc.com/product-detail/C13564.html,DRAFT
+C1591,"C1,C2,C3,C4,C5,C6",6,CL10B104KB8NNNC,100n,0603,Blacky:C_100n_C1591,Logic_reset_CAN,Capacitor_SMD:C_0603_1608Metric,https://www.lcsc.com/product-detail/C1591.html,DRAFT
+C15849,"C7,C8",2,CL10A105KB8NNNC,1u,0603,Blacky:C_1u_C15849,Analog,Capacitor_SMD:C_0603_1608Metric,https://www.lcsc.com/product-detail/C15849.html,DRAFT
+C15850,C12,1,CL21A106KAYNNNE,10u,0805,Blacky:C_10u_C15850,LDO,Capacitor_SMD:C_0805_2012Metric,https://www.lcsc.com/product-detail/C15850.html,DRAFT
+C13585,"C13,C14,C15,C16",4,CL31A106KBHNNNE,10u,1206,Blacky:C_10u_C13585,Buck_1_bridge_3,Capacitor_SMD:C_1206_3216Metric,https://www.lcsc.com/product-detail/C13585.html,DRAFT
+C377088,"C9,C10,C11,C17",4,TCC1206X7R224K101DT,220n,1206,Blacky:C_220n_C377088,Bootstrap_3_VM_1,Capacitor_SMD:C_1206_3216Metric,https://www.lcsc.com/product-detail/C377088.html,DRAFT
+C302029,"C18,C19",2,0603B333J500NT,33n,0603,Blacky:C_33n_C302029,VM_NTC_filter,Capacitor_SMD:C_0603_1608Metric,https://www.lcsc.com/product-detail/C302029.html,DRAFT
+C38523,"C20,C21",2,CL10C120JB8NNNC,12p,0603,Blacky:C_12p_C38523,HSE_load,Capacitor_SMD:C_0603_1608Metric,https://www.lcsc.com/product-detail/C38523.html,DRAFT
+C7471881,"C22,C23",2,189RV0019,220u,"SMD,D6.3xL7.7mm",Blacky:C_220u_C7471881,Bus_bulk,Capacitor_SMD:CP_Elec_6.3x7.7,https://www.lcsc.com/product-detail/C7471881.html,DRAFT
+C3911597,L1,1,MSS6132-183MLC,18uH,"SMD,6.1x6.1mm",Blacky:L_18uH_C3911597,Buck,Blacky:Coilcraft_MSS6132,https://www.lcsc.com/product-detail/C3911597.html,DRAFT
+C165701,D1,1,STPS1H100A,STPS1H100A,SMA(DO-214AC),Blacky:D_STPS1H100A_C165701,Buck,Diode_SMD:D_SMA,https://www.lcsc.com/product-detail/C165701.html,DRAFT
+C113988,D2,1,SMBJ15A,SMBJ15A,DO-214AA(SMB),Blacky:D_SMBJ15A_C113988,VM_TVS,Diode_SMD:D_SMB,https://www.lcsc.com/product-detail/C113988.html,DRAFT
+C965804,D3,1,XL-1608UGC-04,GREEN,0603,Blacky:D_GREEN_C965804,Status,LED_SMD:LED_0603_1608Metric,https://www.lcsc.com/product-detail/C965804.html,DRAFT
+C48467,F1,1,0451005.MRL,5A,2410,Blacky:F_5A_C48467,Input,Fuse:Fuse_Littelfuse-NANO2-451_453,https://www.lcsc.com/product-detail/C48467.html,DRAFT
+C13738,Y1,1,X322516MLB4SI,16MHz,SMD3225-4P,Blacky:Y_16MHz_C13738,HSE,Crystal:Crystal_SMD_3225-4Pin_3.2x2.5mm,https://www.lcsc.com/product-detail/C13738.html,DRAFT
+C8465,J1,1,WJ500V-5.08-2P,VIN,"Plugin,P=5.08mm",Blacky:J_VIN_C8465,Supply,Blacky:WJ500V_5.08_2P,https://www.lcsc.com/product-detail/C8465.html,DRAFT
+C72334,J2,1,WJ500V-5.08-03P-14-00A,UVW,"插件,P=5.08mm",Blacky:J_UVW_C72334,Motor,Blacky:WJ500V_5.08_3P,https://www.lcsc.com/product-detail/C72334.html,DRAFT
+C49257,"J3,J4,J5,J6,J7",5,2.54-1*3PPin,IO,"Plugin,P=2.54mm",Blacky:J_IO_C49257,CAN_UART_PWM_SWD_A_SWD_B,Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical,https://www.lcsc.com/product-detail/C49257.html,DRAFT
