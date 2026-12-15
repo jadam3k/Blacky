@@ -8556,7 +8556,7 @@
 		(uuid "1f3c98d5-b8d8-464b-a66a-662f43d72868")
 	)
 	(junction
-		(at 118.11 50.8)
+		(at 85.09 50.8)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "24166254-bd74-4558-b406-fb504d07f5b9")
@@ -8568,7 +8568,7 @@
 		(uuid "28d90a95-5a9c-4a62-99e0-55d950b6fbab")
 	)
 	(junction
-		(at 99.06 50.8)
+		(at 73.66 50.8)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "3be2a95b-14e7-4414-933e-3aebe1240f75")
@@ -8598,7 +8598,7 @@
 		(uuid "49528e8b-067c-4e71-98f2-15ab21b1dcac")
 	)
 	(junction
-		(at 77.47 50.8)
+		(at 67.31 50.8)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "4a8b4a2e-3c76-4c68-9aab-25e5af9b76cf")
@@ -8634,7 +8634,7 @@
 		(uuid "5d62827f-21cc-4abb-934c-28d3633fe578")
 	)
 	(junction
-		(at 118.11 68.58)
+		(at 85.09 68.58)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "5e341a1f-440a-44ab-b84f-40c8e9790a4f")
@@ -8688,6 +8688,12 @@
 		(uuid "79820d48-f8a7-4fb1-96ba-ee3812ccaf0a")
 	)
 	(junction
+		(at 73.66 68.58)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "82b0ad9a-710b-4f7c-aeda-7852e548e46f")
+	)
+	(junction
 		(at 426.72 66.04)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -8724,7 +8730,7 @@
 		(uuid "8be57e0c-3e4f-4c34-a4a1-087de3d9c82e")
 	)
 	(junction
-		(at 137.16 50.8)
+		(at 96.52 50.8)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "9587149d-a2b9-480d-98c4-7168b1c92f41")
@@ -8740,12 +8746,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "99d97013-2738-4d0a-9a0e-b0a76aa382bd")
-	)
-	(junction
-		(at 99.06 68.58)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "9bb4329d-bae1-45ab-8bad-8fd44ff0863d")
 	)
 	(junction
 		(at 346.71 129.54)
@@ -8856,7 +8856,7 @@
 		(uuid "f3ca9e5c-334b-4226-9b53-ac7a55a751dc")
 	)
 	(junction
-		(at 77.47 68.58)
+		(at 67.31 68.58)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "f3db079e-4b55-4a73-8b4d-cfaa4ed3a324")
@@ -8984,16 +8984,6 @@
 			(type default)
 		)
 		(uuid "0028c8fb-7c0e-48fb-8f63-371af6010ba6")
-	)
-	(wire
-		(pts
-			(xy 99.06 68.58) (xy 118.11 68.58)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "006c1728-4c42-4a35-95b8-da011a5a3a8d")
 	)
 	(wire
 		(pts
@@ -9237,7 +9227,7 @@
 	)
 	(wire
 		(pts
-			(xy 137.16 63.5) (xy 137.16 68.58)
+			(xy 96.52 63.5) (xy 96.52 68.58)
 		)
 		(stroke
 			(width 0)
@@ -9557,7 +9547,7 @@
 	)
 	(wire
 		(pts
-			(xy 48.26 68.58) (xy 77.47 68.58)
+			(xy 48.26 68.58) (xy 73.66 68.58)
 		)
 		(stroke
 			(width 0)
@@ -9827,7 +9817,7 @@
 	)
 	(wire
 		(pts
-			(xy 118.11 63.5) (xy 118.11 68.58)
+			(xy 85.09 63.5) (xy 85.09 68.58)
 		)
 		(stroke
 			(width 0)
@@ -9854,16 +9844,6 @@
 			(type default)
 		)
 		(uuid "43f2f63d-4b7c-466f-9a44-6a06a4bcea8b")
-	)
-	(wire
-		(pts
-			(xy 137.16 50.8) (xy 146.05 50.8)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "455fe38b-41b1-4e67-b72d-aa17f219e656")
 	)
 	(wire
 		(pts
@@ -10047,16 +10027,6 @@
 	)
 	(wire
 		(pts
-			(xy 77.47 68.58) (xy 99.06 68.58)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "52f76ab8-ee26-4097-89f4-5e949eb284f2")
-	)
-	(wire
-		(pts
 			(xy 346.71 71.12) (xy 346.71 82.55)
 		)
 		(stroke
@@ -10184,16 +10154,6 @@
 			(type default)
 		)
 		(uuid "5dd212c3-527d-491f-ae0f-25e213f29c82")
-	)
-	(wire
-		(pts
-			(xy 77.47 50.8) (xy 99.06 50.8)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5e0bd01e-aaac-43cf-accd-2e5a5d100d46")
 	)
 	(wire
 		(pts
@@ -10494,16 +10454,6 @@
 			(type default)
 		)
 		(uuid "73f2165b-bcc0-4539-9c4a-3c918fdb218f")
-	)
-	(wire
-		(pts
-			(xy 118.11 68.58) (xy 137.16 68.58)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "74010f77-fc5b-42c3-b2e4-fedf3cc452b8")
 	)
 	(wire
 		(pts
@@ -10867,7 +10817,7 @@
 	)
 	(wire
 		(pts
-			(xy 77.47 63.5) (xy 77.47 68.58)
+			(xy 67.31 63.5) (xy 67.31 68.58)
 		)
 		(stroke
 			(width 0)
@@ -10974,16 +10924,6 @@
 			(type default)
 		)
 		(uuid "9b416daa-aba6-4c83-becb-2099e91580dd")
-	)
-	(wire
-		(pts
-			(xy 99.06 50.8) (xy 118.11 50.8)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9b730abc-b6fa-4fe2-9483-8571110c8edf")
 	)
 	(wire
 		(pts
@@ -11447,7 +11387,7 @@
 	)
 	(wire
 		(pts
-			(xy 137.16 50.8) (xy 137.16 55.88)
+			(xy 96.52 50.8) (xy 96.52 55.88)
 		)
 		(stroke
 			(width 0)
@@ -11534,16 +11474,6 @@
 			(type default)
 		)
 		(uuid "c5b0e66e-b032-499c-8046-756a2b2e84b2")
-	)
-	(wire
-		(pts
-			(xy 118.11 50.8) (xy 137.16 50.8)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c7d666b4-9e03-42bc-9632-779aa3703e3c")
 	)
 	(wire
 		(pts
@@ -11747,7 +11677,7 @@
 	)
 	(wire
 		(pts
-			(xy 118.11 50.8) (xy 118.11 55.88)
+			(xy 85.09 50.8) (xy 85.09 55.88)
 		)
 		(stroke
 			(width 0)
@@ -11797,7 +11727,7 @@
 	)
 	(wire
 		(pts
-			(xy 99.06 50.8) (xy 99.06 55.88)
+			(xy 73.66 50.8) (xy 73.66 55.88)
 		)
 		(stroke
 			(width 0)
@@ -11917,7 +11847,7 @@
 	)
 	(wire
 		(pts
-			(xy 60.96 50.8) (xy 77.47 50.8)
+			(xy 60.96 50.8) (xy 101.6 50.8)
 		)
 		(stroke
 			(width 0)
@@ -12007,6 +11937,16 @@
 	)
 	(wire
 		(pts
+			(xy 73.66 68.58) (xy 96.52 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "eab1de9e-ddd1-435d-a5b8-3ce424b146b3")
+	)
+	(wire
+		(pts
 			(xy 443.23 88.9) (xy 443.23 102.87)
 		)
 		(stroke
@@ -12017,7 +11957,7 @@
 	)
 	(wire
 		(pts
-			(xy 77.47 50.8) (xy 77.47 55.88)
+			(xy 67.31 50.8) (xy 67.31 55.88)
 		)
 		(stroke
 			(width 0)
@@ -12127,7 +12067,7 @@
 	)
 	(wire
 		(pts
-			(xy 99.06 63.5) (xy 99.06 68.58)
+			(xy 73.66 63.5) (xy 73.66 68.58)
 		)
 		(stroke
 			(width 0)
@@ -12516,7 +12456,7 @@
 		(uuid "23751e0d-ffff-46fd-ab0c-0cf11599bd03")
 	)
 	(label "VM"
-		(at 146.05 50.8 0)
+		(at 101.6 50.8 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -21915,7 +21855,7 @@
 	)
 	(symbol
 		(lib_id "Blacky:C_220n_C377088")
-		(at 137.16 59.69 0)
+		(at 96.52 59.69 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -21925,7 +21865,7 @@
 		(dnp no)
 		(uuid "9e3fc757-12dd-4eac-bc7a-3a3f0d9652e7")
 		(property "Reference" "C17"
-			(at 140.97 58.42 0)
+			(at 100.33 58.42 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -21936,7 +21876,7 @@
 			)
 		)
 		(property "Value" "220n"
-			(at 140.97 60.96 0)
+			(at 100.33 60.96 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -21947,7 +21887,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
-			(at 137.16 59.69 0)
+			(at 96.52 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21959,7 +21899,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 137.16 59.69 0)
+			(at 96.52 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21971,7 +21911,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 137.16 59.69 0)
+			(at 96.52 59.69 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -21981,7 +21921,7 @@
 			)
 		)
 		(property "MPN" "TCC1206X7R224K101DT"
-			(at 137.16 59.69 0)
+			(at 96.52 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21993,7 +21933,7 @@
 			)
 		)
 		(property "LCSC" "C377088"
-			(at 137.16 59.69 0)
+			(at 96.52 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22005,7 +21945,7 @@
 			)
 		)
 		(property "Supplier URL" "https://www.lcsc.com/product-detail/C377088.html"
-			(at 137.16 59.69 0)
+			(at 96.52 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22255,7 +22195,7 @@
 	)
 	(symbol
 		(lib_id "Blacky:C_220u_C7471881")
-		(at 118.11 59.69 0)
+		(at 85.09 59.69 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -22265,7 +22205,7 @@
 		(dnp no)
 		(uuid "a7b64d68-6838-4948-b378-18b5e231f895")
 		(property "Reference" "C23"
-			(at 121.92 58.42 0)
+			(at 88.9 58.42 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -22276,7 +22216,7 @@
 			)
 		)
 		(property "Value" "220u"
-			(at 121.92 60.96 0)
+			(at 88.9 60.96 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -22287,7 +22227,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:CP_Elec_6.3x7.7"
-			(at 118.11 59.69 0)
+			(at 85.09 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22299,7 +22239,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 118.11 59.69 0)
+			(at 85.09 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22311,7 +22251,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 118.11 59.69 0)
+			(at 85.09 59.69 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -22321,7 +22261,7 @@
 			)
 		)
 		(property "MPN" "189RV0019"
-			(at 118.11 59.69 0)
+			(at 85.09 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22333,7 +22273,7 @@
 			)
 		)
 		(property "LCSC" "C7471881"
-			(at 118.11 59.69 0)
+			(at 85.09 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22345,7 +22285,7 @@
 			)
 		)
 		(property "Supplier URL" "https://www.lcsc.com/product-detail/C7471881.html"
-			(at 118.11 59.69 0)
+			(at 85.09 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24107,7 +24047,7 @@
 	)
 	(symbol
 		(lib_id "Blacky:D_SMBJ15A_C113988")
-		(at 77.47 59.69 270)
+		(at 67.31 59.69 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -24117,7 +24057,7 @@
 		(dnp no)
 		(uuid "c79602cb-cee4-4f44-a716-5189e37c2732")
 		(property "Reference" "D2"
-			(at 73.66 58.42 90)
+			(at 63.5 58.42 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -24128,7 +24068,7 @@
 			)
 		)
 		(property "Value" "SMBJ15A"
-			(at 73.66 60.96 90)
+			(at 63.5 60.96 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -24139,7 +24079,7 @@
 			)
 		)
 		(property "Footprint" "Diode_SMD:D_SMB"
-			(at 77.47 59.69 90)
+			(at 67.31 59.69 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24151,7 +24091,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 77.47 59.69 90)
+			(at 67.31 59.69 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24163,7 +24103,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 77.47 59.69 0)
+			(at 67.31 59.69 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -24173,7 +24113,7 @@
 			)
 		)
 		(property "MPN" "SMBJ15A"
-			(at 77.47 59.69 90)
+			(at 67.31 59.69 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24185,7 +24125,7 @@
 			)
 		)
 		(property "LCSC" "C113988"
-			(at 77.47 59.69 90)
+			(at 67.31 59.69 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24197,7 +24137,7 @@
 			)
 		)
 		(property "Supplier URL" "https://www.lcsc.com/product-detail/C113988.html"
-			(at 77.47 59.69 90)
+			(at 67.31 59.69 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24727,7 +24667,7 @@
 	)
 	(symbol
 		(lib_id "Blacky:C_220u_C7471881")
-		(at 99.06 59.69 0)
+		(at 73.66 59.69 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -24737,7 +24677,7 @@
 		(dnp no)
 		(uuid "d59fb16d-4051-40f1-b140-8c29aebaa3ed")
 		(property "Reference" "C22"
-			(at 102.87 58.42 0)
+			(at 77.47 58.42 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -24748,7 +24688,7 @@
 			)
 		)
 		(property "Value" "220u"
-			(at 102.87 60.96 0)
+			(at 77.47 60.96 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -24759,7 +24699,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:CP_Elec_6.3x7.7"
-			(at 99.06 59.69 0)
+			(at 73.66 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24771,7 +24711,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 99.06 59.69 0)
+			(at 73.66 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24783,7 +24723,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 99.06 59.69 0)
+			(at 73.66 59.69 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -24793,7 +24733,7 @@
 			)
 		)
 		(property "MPN" "189RV0019"
-			(at 99.06 59.69 0)
+			(at 73.66 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24805,7 +24745,7 @@
 			)
 		)
 		(property "LCSC" "C7471881"
-			(at 99.06 59.69 0)
+			(at 73.66 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24817,7 +24757,7 @@
 			)
 		)
 		(property "Supplier URL" "https://www.lcsc.com/product-detail/C7471881.html"
-			(at 99.06 59.69 0)
+			(at 73.66 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
