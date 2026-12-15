@@ -8862,7 +8862,7 @@
 		(uuid "f3db079e-4b55-4a73-8b4d-cfaa4ed3a324")
 	)
 	(junction
-		(at 105.41 242.57)
+		(at 86.36 242.57)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "f42660d4-eac2-4aa2-b963-c7838c96212a")
@@ -9167,7 +9167,7 @@
 	)
 	(wire
 		(pts
-			(xy 105.41 242.57) (xy 105.41 247.65)
+			(xy 86.36 242.57) (xy 86.36 247.65)
 		)
 		(stroke
 			(width 0)
@@ -9887,7 +9887,7 @@
 	)
 	(wire
 		(pts
-			(xy 105.41 242.57) (xy 113.03 242.57)
+			(xy 86.36 242.57) (xy 93.98 242.57)
 		)
 		(stroke
 			(width 0)
@@ -10457,7 +10457,7 @@
 	)
 	(wire
 		(pts
-			(xy 137.16 255.27) (xy 137.16 259.08)
+			(xy 104.14 246.38) (xy 104.14 250.19)
 		)
 		(stroke
 			(width 0)
@@ -10737,7 +10737,7 @@
 	)
 	(wire
 		(pts
-			(xy 105.41 238.76) (xy 105.41 242.57)
+			(xy 86.36 238.76) (xy 86.36 242.57)
 		)
 		(stroke
 			(width 0)
@@ -10957,7 +10957,7 @@
 	)
 	(wire
 		(pts
-			(xy 105.41 227.33) (xy 105.41 231.14)
+			(xy 86.36 227.33) (xy 86.36 231.14)
 		)
 		(stroke
 			(width 0)
@@ -11767,7 +11767,7 @@
 	)
 	(wire
 		(pts
-			(xy 105.41 255.27) (xy 105.41 259.08)
+			(xy 86.36 255.27) (xy 86.36 259.08)
 		)
 		(stroke
 			(width 0)
@@ -12037,7 +12037,7 @@
 	)
 	(wire
 		(pts
-			(xy 137.16 241.3) (xy 137.16 247.65)
+			(xy 104.14 232.41) (xy 104.14 238.76)
 		)
 		(stroke
 			(width 0)
@@ -12426,7 +12426,7 @@
 		(uuid "17f23f92-dee7-4933-928e-6d00c0121cc2")
 	)
 	(label "NRST"
-		(at 113.03 242.57 0)
+		(at 93.98 242.57 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -12706,7 +12706,7 @@
 		(uuid "581e0383-249e-4517-99aa-4fc9a20816fe")
 	)
 	(label "BOOT0"
-		(at 137.16 241.3 0)
+		(at 104.14 232.41 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -16334,7 +16334,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 137.16 259.08 0)
+		(at 104.14 250.19 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -16344,7 +16344,7 @@
 		(dnp no)
 		(uuid "4bff2e00-762c-42a9-8212-b98ea202fb0d")
 		(property "Reference" "#PWR010"
-			(at 137.16 259.08 0)
+			(at 104.14 250.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16355,7 +16355,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 137.16 264.16 0)
+			(at 104.14 255.27 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16365,7 +16365,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 137.16 259.08 0)
+			(at 104.14 250.19 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16375,7 +16375,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 137.16 259.08 0)
+			(at 104.14 250.19 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16385,7 +16385,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 137.16 259.08 0)
+			(at 104.14 250.19 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16526,7 +16526,7 @@
 	)
 	(symbol
 		(lib_id "Blacky:C_100n_C1591")
-		(at 105.41 251.46 0)
+		(at 86.36 251.46 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -16536,7 +16536,7 @@
 		(dnp no)
 		(uuid "4f3a86c5-f7c4-469b-bb32-06a174571602")
 		(property "Reference" "C5"
-			(at 109.22 250.19 0)
+			(at 90.17 250.19 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16547,7 +16547,7 @@
 			)
 		)
 		(property "Value" "100n"
-			(at 109.22 252.73 0)
+			(at 90.17 252.73 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16558,7 +16558,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 105.41 251.46 0)
+			(at 86.36 251.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16570,7 +16570,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 105.41 251.46 0)
+			(at 86.36 251.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16582,7 +16582,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 105.41 251.46 0)
+			(at 86.36 251.46 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16592,7 +16592,7 @@
 			)
 		)
 		(property "MPN" "CL10B104KB8NNNC"
-			(at 105.41 251.46 0)
+			(at 86.36 251.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16604,7 +16604,7 @@
 			)
 		)
 		(property "LCSC" "C1591"
-			(at 105.41 251.46 0)
+			(at 86.36 251.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16616,7 +16616,7 @@
 			)
 		)
 		(property "Supplier URL" "https://www.lcsc.com/product-detail/C1591.html"
-			(at 105.41 251.46 0)
+			(at 86.36 251.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17779,7 +17779,7 @@
 	)
 	(symbol
 		(lib_id "Blacky:R_100k_C25803")
-		(at 105.41 234.95 0)
+		(at 86.36 234.95 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -17789,7 +17789,7 @@
 		(dnp no)
 		(uuid "5fad26b7-9daa-4bd2-83b9-2df25a28afe0")
 		(property "Reference" "R16"
-			(at 109.22 233.68 0)
+			(at 90.17 233.68 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17800,7 +17800,7 @@
 			)
 		)
 		(property "Value" "100k"
-			(at 109.22 236.22 0)
+			(at 90.17 236.22 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17811,7 +17811,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 105.41 234.95 0)
+			(at 86.36 234.95 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17823,7 +17823,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 105.41 234.95 0)
+			(at 86.36 234.95 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17835,7 +17835,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 105.41 234.95 0)
+			(at 86.36 234.95 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17845,7 +17845,7 @@
 			)
 		)
 		(property "MPN" "0603WAF1003T5E"
-			(at 105.41 234.95 0)
+			(at 86.36 234.95 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17857,7 +17857,7 @@
 			)
 		)
 		(property "LCSC" "C25803"
-			(at 105.41 234.95 0)
+			(at 86.36 234.95 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17869,7 +17869,7 @@
 			)
 		)
 		(property "Supplier URL" "https://www.lcsc.com/product-detail/C25803.html"
-			(at 105.41 234.95 0)
+			(at 86.36 234.95 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21392,7 +21392,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 105.41 259.08 0)
+		(at 86.36 259.08 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -21402,7 +21402,7 @@
 		(dnp no)
 		(uuid "99780285-57a9-4b74-96e4-cb77e96ca19e")
 		(property "Reference" "#PWR009"
-			(at 105.41 259.08 0)
+			(at 86.36 259.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21413,7 +21413,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 105.41 264.16 0)
+			(at 86.36 264.16 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -21423,7 +21423,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 105.41 259.08 0)
+			(at 86.36 259.08 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -21433,7 +21433,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 105.41 259.08 0)
+			(at 86.36 259.08 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -21443,7 +21443,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 105.41 259.08 0)
+			(at 86.36 259.08 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -23155,7 +23155,7 @@
 	)
 	(symbol
 		(lib_id "power:+3V3")
-		(at 105.41 227.33 0)
+		(at 86.36 227.33 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -23165,7 +23165,7 @@
 		(dnp no)
 		(uuid "b2841c14-e489-4b3f-ad50-7dcea920d581")
 		(property "Reference" "#PWR008"
-			(at 105.41 227.33 0)
+			(at 86.36 227.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23176,7 +23176,7 @@
 			)
 		)
 		(property "Value" "+3V3"
-			(at 105.41 222.25 0)
+			(at 86.36 222.25 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -23186,7 +23186,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 105.41 227.33 0)
+			(at 86.36 227.33 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -23196,7 +23196,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 105.41 227.33 0)
+			(at 86.36 227.33 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -23206,7 +23206,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 105.41 227.33 0)
+			(at 86.36 227.33 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -25266,7 +25266,7 @@
 	)
 	(symbol
 		(lib_id "Blacky:R_100k_C25803")
-		(at 137.16 251.46 0)
+		(at 104.14 242.57 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -25276,7 +25276,7 @@
 		(dnp no)
 		(uuid "e6f070f7-d504-4b98-9092-0a7cbb19775c")
 		(property "Reference" "R40"
-			(at 140.97 250.19 0)
+			(at 107.95 241.3 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -25287,7 +25287,7 @@
 			)
 		)
 		(property "Value" "100k"
-			(at 140.97 252.73 0)
+			(at 107.95 243.84 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -25298,7 +25298,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 137.16 251.46 0)
+			(at 104.14 242.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25310,7 +25310,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 137.16 251.46 0)
+			(at 104.14 242.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25322,7 +25322,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 137.16 251.46 0)
+			(at 104.14 242.57 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -25332,7 +25332,7 @@
 			)
 		)
 		(property "MPN" "0603WAF1003T5E"
-			(at 137.16 251.46 0)
+			(at 104.14 242.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25344,7 +25344,7 @@
 			)
 		)
 		(property "LCSC" "C25803"
-			(at 137.16 251.46 0)
+			(at 104.14 242.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25356,7 +25356,7 @@
 			)
 		)
 		(property "Supplier URL" "https://www.lcsc.com/product-detail/C25803.html"
-			(at 137.16 251.46 0)
+			(at 104.14 242.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
