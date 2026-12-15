@@ -7831,8 +7831,8 @@
 		(uuid "6bc6d414-84a6-4604-a037-552768947e13")
 	)
 	(rectangle
-		(start 15.24 213.36)
-		(end 115.57 273.05)
+		(start 27.94 213.36)
+		(end 115.57 266.7)
 		(stroke
 			(width 0.3556)
 			(type solid)
@@ -8180,9 +8180,9 @@
 		)
 		(uuid "7cc0f8f2-ae58-4175-a629-f4609fc3eae4")
 	)
-	(text "04   Rezonator HSE, reset i tryb rozruchu"
+	(text "Rezonator HSE, reset i tryb rozruchu"
 		(exclude_from_sim no)
-		(at 19.05 218.44 0)
+		(at 33.274 216.916 0)
 		(effects
 			(font
 				(size 2 2)
