@@ -26283,7 +26283,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "fcd98104-3855-40c0-ae7f-01b53e84feb2")
 		(property "Reference" "R38"
 			(at 96.52 321.31 0)
