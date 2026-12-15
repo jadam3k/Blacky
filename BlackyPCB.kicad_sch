@@ -7947,41 +7947,6 @@
 		)
 		(uuid "e8e7a0c8-a4ff-4fe0-8aa9-9f20c4f41cf7")
 	)
-	(text "Pomiar prądu"
-		(exclude_from_sim no)
-		(at 233.68 344.17 0)
-		(effects
-			(font
-				(size 1.7 1.7)
-				(bold yes)
-			)
-			(justify left)
-		)
-		(uuid "069d2446-65b4-4840-b58f-67b1aa8712f3")
-	)
-	(text "Sprawdź zakłócenia pomiaru przy pracy mostka."
-		(exclude_from_sim no)
-		(at 16.51 353.06 0)
-		(effects
-			(font
-				(size 1.5 1.5)
-			)
-			(justify left)
-		)
-		(uuid "0b1a97bf-24cb-421b-897f-2a2806fe4ed4")
-	)
-	(text "Uwagi do PCB"
-		(exclude_from_sim no)
-		(at 16.51 344.17 0)
-		(effects
-			(font
-				(size 1.7 1.7)
-				(bold yes)
-			)
-			(justify left)
-		)
-		(uuid "1eaf48f4-285e-4f32-8ae4-d860c56ea097")
-	)
 	(text "Odsprzęganie 3,3 V"
 		(exclude_from_sim no)
 		(at 19.05 148.59 0)
@@ -8160,17 +8125,6 @@
 		)
 		(uuid "903ebdba-9892-4485-b018-0fb161bfbfe9")
 	)
-	(text "Ustaw offset i próg zabezpieczenia przed startem."
-		(exclude_from_sim no)
-		(at 233.68 360.68 0)
-		(effects
-			(font
-				(size 1.5 1.5)
-			)
-			(justify left)
-		)
-		(uuid "a26edf06-6aab-4652-a35e-243d74a043e4")
-	)
 	(text "C3 i C7 przy VDDA, C4 i C8 przy VREF+."
 		(exclude_from_sim no)
 		(at 48.26 185.42 0)
@@ -8323,28 +8277,6 @@
 			(justify left)
 		)
 		(uuid "db171840-115f-4f3a-b97e-fcf1ed1bb068")
-	)
-	(text "C9–C11 blisko BOOT i OUT, C14–C16 przy półmostkach."
-		(exclude_from_sim no)
-		(at 16.51 360.68 0)
-		(effects
-			(font
-				(size 1.5 1.5)
-			)
-			(justify left)
-		)
-		(uuid "e7dd19f3-3cd0-4764-92db-7a25bf7685e4")
-	)
-	(text "Zero 1,306 V · 93 mV/A nominalnie"
-		(exclude_from_sim no)
-		(at 233.68 353.06 0)
-		(effects
-			(font
-				(size 1.5 1.5)
-			)
-			(justify left)
-		)
-		(uuid "efa25345-8f55-423f-be02-32f376aba7d4")
 	)
 	(text "Bez czujników Halla"
 		(exclude_from_sim no)
