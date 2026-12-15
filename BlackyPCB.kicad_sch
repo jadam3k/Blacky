@@ -7870,7 +7870,7 @@
 		(uuid "7eeea6c2-ed31-4633-92a6-f7eacb7055c1")
 	)
 	(rectangle
-		(start 15.24 290.83)
+		(start 33.02 290.83)
 		(end 128.27 347.98)
 		(stroke
 			(width 0.3556)
@@ -8217,7 +8217,7 @@
 	)
 	(text "J3    1 CANH     2 CANL     3 GND"
 		(exclude_from_sim no)
-		(at 20.828 342.9 0)
+		(at 38.1 343.154 0)
 		(effects
 			(font
 				(size 1.45 1.45)
@@ -8347,7 +8347,7 @@
 	)
 	(text "CAN   /   3,3 V"
 		(exclude_from_sim no)
-		(at 19.558 294.132 0)
+		(at 34.798 295.148 0)
 		(effects
 			(font
 				(size 2 2)
