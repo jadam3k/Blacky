@@ -7983,17 +7983,6 @@
 		)
 		(uuid "5ec7b76a-33c1-4e56-91f2-c3195139a576")
 	)
-	(text "Zmierz prąd faz i temperaturę MOSFET-ów."
-		(exclude_from_sim no)
-		(at 408.94 271.78 0)
-		(effects
-			(font
-				(size 1.5 1.5)
-			)
-			(justify left)
-		)
-		(uuid "5f933b29-7f69-49af-a6dc-93e453c673d6")
-	)
 	(text "Faza V"
 		(exclude_from_sim no)
 		(at 364.49 30.48 0)
@@ -8221,17 +8210,6 @@
 		)
 		(uuid "d0249b96-813b-48d1-9f63-72ab5da6b2d2")
 	)
-	(text "J6.1 to VTref. Zasil płytkę przez J1."
-		(exclude_from_sim no)
-		(at 274.32 271.78 0)
-		(effects
-			(font
-				(size 1.5 1.5)
-			)
-			(justify left)
-		)
-		(uuid "d4b4736b-e424-40b0-a6cd-486e80dde9ee")
-	)
 	(text "J5    1 PWM 3,3 V     2 i 3 GND"
 		(exclude_from_sim no)
 		(at 196.85 332.74 0)
@@ -8266,17 +8244,6 @@
 			(justify left)
 		)
 		(uuid "db171840-115f-4f3a-b97e-fcf1ed1bb068")
-	)
-	(text "Bez czujników Halla"
-		(exclude_from_sim no)
-		(at 408.94 260.35 0)
-		(effects
-			(font
-				(size 1.5 1.5)
-			)
-			(justify left)
-		)
-		(uuid "ff0db8a7-1d98-4f02-a1ab-0c1188062f03")
 	)
 	(junction
 		(at 306.07 182.88)
