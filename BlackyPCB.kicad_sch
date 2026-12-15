@@ -8651,7 +8651,7 @@
 		(uuid "5e341a1f-440a-44ab-b84f-40c8e9790a4f")
 	)
 	(junction
-		(at 110.49 331.47)
+		(at 99.06 331.47)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "68acfe9f-9304-43d0-b929-3c36f236bafa")
@@ -8903,7 +8903,7 @@
 		(uuid "f8f6e708-1c60-43bd-b595-f31f5b26a16d")
 	)
 	(junction
-		(at 110.49 313.69)
+		(at 99.06 313.69)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "fad0a476-9af8-4388-b99c-472e42a34ecb")
@@ -9228,7 +9228,7 @@
 	)
 	(wire
 		(pts
-			(xy 125.73 323.85) (xy 125.73 331.47)
+			(xy 109.22 323.85) (xy 109.22 331.47)
 		)
 		(stroke
 			(width 0)
@@ -9575,16 +9575,6 @@
 			(type default)
 		)
 		(uuid "2e52ab45-7f70-4073-b962-189d5528fa14")
-	)
-	(wire
-		(pts
-			(xy 110.49 331.47) (xy 125.73 331.47)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2e72c1cf-91a4-4d7e-bf96-a0a3cf2014df")
 	)
 	(wire
 		(pts
@@ -10288,7 +10278,7 @@
 	)
 	(wire
 		(pts
-			(xy 95.25 331.47) (xy 110.49 331.47)
+			(xy 95.25 331.47) (xy 109.22 331.47)
 		)
 		(stroke
 			(width 0)
@@ -10528,7 +10518,7 @@
 	)
 	(wire
 		(pts
-			(xy 110.49 326.39) (xy 110.49 331.47)
+			(xy 99.06 326.39) (xy 99.06 331.47)
 		)
 		(stroke
 			(width 0)
@@ -10888,7 +10878,7 @@
 	)
 	(wire
 		(pts
-			(xy 95.25 313.69) (xy 110.49 313.69)
+			(xy 95.25 313.69) (xy 109.22 313.69)
 		)
 		(stroke
 			(width 0)
@@ -10918,7 +10908,7 @@
 	)
 	(wire
 		(pts
-			(xy 133.35 326.39) (xy 133.35 334.01)
+			(xy 116.84 326.39) (xy 116.84 334.01)
 		)
 		(stroke
 			(width 0)
@@ -11008,7 +10998,7 @@
 	)
 	(wire
 		(pts
-			(xy 125.73 313.69) (xy 125.73 321.31)
+			(xy 109.22 313.69) (xy 109.22 321.31)
 		)
 		(stroke
 			(width 0)
@@ -11248,7 +11238,7 @@
 	)
 	(wire
 		(pts
-			(xy 110.49 313.69) (xy 110.49 318.77)
+			(xy 99.06 313.69) (xy 99.06 318.77)
 		)
 		(stroke
 			(width 0)
@@ -11448,16 +11438,6 @@
 	)
 	(wire
 		(pts
-			(xy 110.49 313.69) (xy 125.73 313.69)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "bd5f01df-2320-411e-8b70-1a6ddb179d89")
-	)
-	(wire
-		(pts
 			(xy 539.75 82.55) (xy 539.75 88.9)
 		)
 		(stroke
@@ -11568,7 +11548,7 @@
 	)
 	(wire
 		(pts
-			(xy 125.73 323.85) (xy 139.7 323.85)
+			(xy 109.22 323.85) (xy 123.19 323.85)
 		)
 		(stroke
 			(width 0)
@@ -11758,7 +11738,7 @@
 	)
 	(wire
 		(pts
-			(xy 125.73 321.31) (xy 139.7 321.31)
+			(xy 109.22 321.31) (xy 123.19 321.31)
 		)
 		(stroke
 			(width 0)
@@ -11958,7 +11938,7 @@
 	)
 	(wire
 		(pts
-			(xy 133.35 326.39) (xy 139.7 326.39)
+			(xy 116.84 326.39) (xy 123.19 326.39)
 		)
 		(stroke
 			(width 0)
@@ -15055,7 +15035,7 @@
 	)
 	(symbol
 		(lib_id "Blacky:J_IO_C49257")
-		(at 144.78 323.85 0)
+		(at 128.27 323.85 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -15065,7 +15045,7 @@
 		(dnp no)
 		(uuid "2b7b465d-17d3-431b-8492-ad8d6446092a")
 		(property "Reference" "J3"
-			(at 144.78 314.96 0)
+			(at 128.27 314.96 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15075,7 +15055,7 @@
 			)
 		)
 		(property "Value" "IO"
-			(at 144.78 317.5 0)
+			(at 128.27 317.5 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15085,7 +15065,7 @@
 			)
 		)
 		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical"
-			(at 144.78 323.85 0)
+			(at 128.27 323.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15096,7 +15076,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 144.78 323.85 0)
+			(at 128.27 323.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15107,7 +15087,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 144.78 323.85 0)
+			(at 128.27 323.85 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15117,7 +15097,7 @@
 			)
 		)
 		(property "MPN" "2.54-1*3PPin"
-			(at 144.78 323.85 0)
+			(at 128.27 323.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15128,7 +15108,7 @@
 			)
 		)
 		(property "LCSC" "C49257"
-			(at 144.78 323.85 0)
+			(at 128.27 323.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15139,7 +15119,7 @@
 			)
 		)
 		(property "Supplier URL" "https://www.lcsc.com/product-detail/C49257.html"
-			(at 144.78 323.85 0)
+			(at 128.27 323.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23674,7 +23654,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 133.35 334.01 0)
+		(at 116.84 334.01 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -23684,7 +23664,7 @@
 		(dnp no)
 		(uuid "b8f2d42e-13cd-439a-8bcd-4271dbcf89f1")
 		(property "Reference" "#PWR022"
-			(at 133.35 334.01 0)
+			(at 116.84 334.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23695,7 +23675,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 133.35 339.09 0)
+			(at 116.84 339.09 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -23705,7 +23685,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 133.35 334.01 0)
+			(at 116.84 334.01 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -23715,7 +23695,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 133.35 334.01 0)
+			(at 116.84 334.01 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -23725,7 +23705,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 133.35 334.01 0)
+			(at 116.84 334.01 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -26317,7 +26297,7 @@
 	)
 	(symbol
 		(lib_id "Blacky:R_120R_C22787")
-		(at 110.49 322.58 0)
+		(at 99.06 322.58 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -26327,7 +26307,7 @@
 		(dnp no)
 		(uuid "fcd98104-3855-40c0-ae7f-01b53e84feb2")
 		(property "Reference" "R38"
-			(at 114.3 321.31 0)
+			(at 102.87 321.31 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -26338,7 +26318,7 @@
 			)
 		)
 		(property "Value" "120R"
-			(at 114.3 323.85 0)
+			(at 102.87 323.85 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -26349,7 +26329,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 110.49 322.58 0)
+			(at 99.06 322.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26361,7 +26341,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 110.49 322.58 0)
+			(at 99.06 322.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26373,7 +26353,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 110.49 322.58 0)
+			(at 99.06 322.58 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -26383,7 +26363,7 @@
 			)
 		)
 		(property "MPN" "0603WAF1200T5E"
-			(at 110.49 322.58 0)
+			(at 99.06 322.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26395,7 +26375,7 @@
 			)
 		)
 		(property "LCSC" "C22787"
-			(at 110.49 322.58 0)
+			(at 99.06 322.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26407,7 +26387,7 @@
 			)
 		)
 		(property "Supplier URL" "https://www.lcsc.com/product-detail/C22787.html"
-			(at 110.49 322.58 0)
+			(at 99.06 322.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
