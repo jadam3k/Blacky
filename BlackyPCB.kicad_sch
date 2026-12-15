@@ -8760,7 +8760,7 @@
 		(uuid "9e641809-b7cb-4703-a7b0-1128a96549a6")
 	)
 	(junction
-		(at 53.34 254)
+		(at 53.34 252.73)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "a0f82207-2bb8-4d62-8c57-b5330924965d")
@@ -9047,7 +9047,7 @@
 	)
 	(wire
 		(pts
-			(xy 53.34 254) (xy 60.96 254)
+			(xy 53.34 252.73) (xy 60.96 252.73)
 		)
 		(stroke
 			(width 0)
@@ -9417,7 +9417,7 @@
 	)
 	(wire
 		(pts
-			(xy 53.34 245.11) (xy 53.34 254)
+			(xy 53.34 245.11) (xy 53.34 252.73)
 		)
 		(stroke
 			(width 0)
@@ -11637,7 +11637,7 @@
 	)
 	(wire
 		(pts
-			(xy 45.72 254) (xy 53.34 254)
+			(xy 45.72 252.73) (xy 53.34 252.73)
 		)
 		(stroke
 			(width 0)
@@ -11677,7 +11677,7 @@
 	)
 	(wire
 		(pts
-			(xy 60.96 250.19) (xy 60.96 254)
+			(xy 60.96 250.19) (xy 60.96 252.73)
 		)
 		(stroke
 			(width 0)
@@ -11997,7 +11997,7 @@
 	)
 	(wire
 		(pts
-			(xy 25.4 240.03) (xy 49.53 240.03)
+			(xy 36.83 240.03) (xy 49.53 240.03)
 		)
 		(stroke
 			(width 0)
@@ -12157,7 +12157,7 @@
 	)
 	(wire
 		(pts
-			(xy 45.72 250.19) (xy 45.72 254)
+			(xy 45.72 250.19) (xy 45.72 252.73)
 		)
 		(stroke
 			(width 0)
@@ -12307,7 +12307,7 @@
 	)
 	(wire
 		(pts
-			(xy 53.34 254) (xy 53.34 256.54)
+			(xy 53.34 252.73) (xy 53.34 255.27)
 		)
 		(stroke
 			(width 0)
@@ -12736,7 +12736,7 @@
 		(uuid "6718791e-46a0-48d9-a4fb-8036b86ab927")
 	)
 	(label "OSC_IN"
-		(at 25.4 240.03 180)
+		(at 36.83 240.03 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -13391,7 +13391,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 53.34 256.54 0)
+		(at 53.34 255.27 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -13401,7 +13401,7 @@
 		(dnp no)
 		(uuid "0658a793-aff7-4d80-bb58-75750c46eac6")
 		(property "Reference" "#PWR007"
-			(at 53.34 256.54 0)
+			(at 53.34 255.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13412,7 +13412,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 53.34 261.62 0)
+			(at 53.34 260.35 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13422,7 +13422,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 53.34 256.54 0)
+			(at 53.34 255.27 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13432,7 +13432,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 53.34 256.54 0)
+			(at 53.34 255.27 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13442,7 +13442,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 53.34 256.54 0)
+			(at 53.34 255.27 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
