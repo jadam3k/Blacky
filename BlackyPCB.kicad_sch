@@ -10298,7 +10298,7 @@
 	)
 	(wire
 		(pts
-			(xy 64.77 293.37) (xy 64.77 313.69)
+			(xy 64.77 302.26) (xy 64.77 313.69)
 		)
 		(stroke
 			(width 0)
@@ -10735,16 +10735,6 @@
 			(type default)
 		)
 		(uuid "7ff4399d-1a44-452b-8d11-c0a173be7d90")
-	)
-	(wire
-		(pts
-			(xy 83.82 311.15) (xy 83.82 309.88)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8033aad5-e929-413d-ac1c-3d6989e5eb70")
 	)
 	(wire
 		(pts
@@ -21110,7 +21100,7 @@
 	)
 	(symbol
 		(lib_id "power:+3V3")
-		(at 64.77 293.37 0)
+		(at 64.77 302.26 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -21120,7 +21110,7 @@
 		(dnp no)
 		(uuid "96f40163-b8d7-4ad0-ae40-c2b7b89f2d91")
 		(property "Reference" "#PWR018"
-			(at 64.77 293.37 0)
+			(at 64.77 302.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21131,7 +21121,7 @@
 			)
 		)
 		(property "Value" "+3V3"
-			(at 64.77 288.29 0)
+			(at 64.77 297.18 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -21141,7 +21131,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 64.77 293.37 0)
+			(at 64.77 302.26 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -21151,7 +21141,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 64.77 293.37 0)
+			(at 64.77 302.26 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -21161,7 +21151,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 64.77 293.37 0)
+			(at 64.77 302.26 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -25863,7 +25853,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 83.82 309.88 0)
+		(at 83.82 311.15 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -25873,7 +25863,7 @@
 		(dnp no)
 		(uuid "f4e5d5e2-ea73-48da-ba53-cacfa515e34a")
 		(property "Reference" "#PWR019"
-			(at 83.82 309.88 0)
+			(at 83.82 311.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25884,7 +25874,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 83.82 314.96 0)
+			(at 83.82 316.23 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -25894,7 +25884,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 83.82 309.88 0)
+			(at 83.82 311.15 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -25904,7 +25894,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 83.82 309.88 0)
+			(at 83.82 311.15 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -25914,7 +25904,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 83.82 309.88 0)
+			(at 83.82 311.15 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
