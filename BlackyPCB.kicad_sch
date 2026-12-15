@@ -8040,17 +8040,6 @@
 		)
 		(uuid "2c9096c0-7e22-4488-ab87-29ecb5b0dfd9")
 	)
-	(text "[TARGET] R38 montować wyłącznie na końcu magistrali."
-		(exclude_from_sim no)
-		(at 20.32 351.79 0)
-		(effects
-			(font
-				(size 1.5 1.5)
-			)
-			(justify left)
-		)
-		(uuid "3259ff4d-cede-48e5-8c5b-0c532b72020a")
-	)
 	(text "[TARGET] 5 A RMS na fazę. Limit zasilacza ustalić osobno."
 		(exclude_from_sim no)
 		(at 443.23 341.63 0)
