@@ -8345,7 +8345,7 @@
 		)
 		(uuid "c65974a6-fc98-4a0e-b734-d7b713d14b80")
 	)
-	(text "07   CAN klasyczny   /   3,3 V"
+	(text "CAN   /   3,3 V"
 		(exclude_from_sim no)
 		(at 19.05 283.21 0)
 		(effects
