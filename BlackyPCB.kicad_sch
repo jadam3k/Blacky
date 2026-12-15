@@ -9528,7 +9528,7 @@
 	)
 	(wire
 		(pts
-			(xy 44.45 326.39) (xy 44.45 331.47)
+			(xy 53.34 326.39) (xy 53.34 332.74)
 		)
 		(stroke
 			(width 0)
@@ -9598,7 +9598,7 @@
 	)
 	(wire
 		(pts
-			(xy 36.83 318.77) (xy 54.61 318.77)
+			(xy 50.8 318.77) (xy 54.61 318.77)
 		)
 		(stroke
 			(width 0)
@@ -10028,7 +10028,7 @@
 	)
 	(wire
 		(pts
-			(xy 36.83 321.31) (xy 54.61 321.31)
+			(xy 50.8 321.31) (xy 54.61 321.31)
 		)
 		(stroke
 			(width 0)
@@ -12208,7 +12208,7 @@
 	)
 	(wire
 		(pts
-			(xy 44.45 326.39) (xy 54.61 326.39)
+			(xy 53.34 326.39) (xy 54.61 326.39)
 		)
 		(stroke
 			(width 0)
@@ -12607,7 +12607,7 @@
 		(uuid "2bc1512e-4140-49fc-81bc-23c6ef46ec36")
 	)
 	(label "CAN_TX"
-		(at 36.83 318.77 180)
+		(at 50.8 318.77 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -13307,7 +13307,7 @@
 		(uuid "f4c3d3d6-e23e-4cb0-94a7-1c1c66c39d36")
 	)
 	(label "CAN_RX"
-		(at 36.83 321.31 180)
+		(at 50.8 321.31 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -20557,7 +20557,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 44.45 331.47 0)
+		(at 53.34 332.74 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -20567,7 +20567,7 @@
 		(dnp no)
 		(uuid "87da3931-896b-4fc7-bf04-42f1e7bffdbf")
 		(property "Reference" "#PWR021"
-			(at 44.45 331.47 0)
+			(at 53.34 332.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20578,7 +20578,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 44.45 336.55 0)
+			(at 53.34 337.82 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -20588,7 +20588,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 44.45 331.47 0)
+			(at 53.34 332.74 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -20598,7 +20598,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 44.45 331.47 0)
+			(at 53.34 332.74 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -20608,7 +20608,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 44.45 331.47 0)
+			(at 53.34 332.74 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
