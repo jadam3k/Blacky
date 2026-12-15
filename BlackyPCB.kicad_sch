@@ -10857,7 +10857,7 @@
 	)
 	(wire
 		(pts
-			(xy 97.79 326.39) (xy 97.79 334.01)
+			(xy 92.71 326.39) (xy 92.71 334.01)
 		)
 		(stroke
 			(width 0)
@@ -11497,7 +11497,7 @@
 	)
 	(wire
 		(pts
-			(xy 90.17 323.85) (xy 104.14 323.85)
+			(xy 90.17 323.85) (xy 99.06 323.85)
 		)
 		(stroke
 			(width 0)
@@ -11697,7 +11697,7 @@
 	)
 	(wire
 		(pts
-			(xy 90.17 321.31) (xy 104.14 321.31)
+			(xy 90.17 321.31) (xy 99.06 321.31)
 		)
 		(stroke
 			(width 0)
@@ -11897,7 +11897,7 @@
 	)
 	(wire
 		(pts
-			(xy 97.79 326.39) (xy 104.14 326.39)
+			(xy 92.71 326.39) (xy 99.06 326.39)
 		)
 		(stroke
 			(width 0)
@@ -14994,7 +14994,7 @@
 	)
 	(symbol
 		(lib_id "Blacky:J_IO_C49257")
-		(at 109.22 323.85 0)
+		(at 104.14 323.85 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -15004,7 +15004,7 @@
 		(dnp no)
 		(uuid "2b7b465d-17d3-431b-8492-ad8d6446092a")
 		(property "Reference" "J3"
-			(at 109.22 314.96 0)
+			(at 104.14 314.96 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15014,7 +15014,7 @@
 			)
 		)
 		(property "Value" "IO"
-			(at 109.22 317.5 0)
+			(at 104.14 317.5 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15024,7 +15024,7 @@
 			)
 		)
 		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical"
-			(at 109.22 323.85 0)
+			(at 104.14 323.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15035,7 +15035,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 109.22 323.85 0)
+			(at 104.14 323.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15046,7 +15046,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 109.22 323.85 0)
+			(at 104.14 323.85 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15056,7 +15056,7 @@
 			)
 		)
 		(property "MPN" "2.54-1*3PPin"
-			(at 109.22 323.85 0)
+			(at 104.14 323.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15067,7 +15067,7 @@
 			)
 		)
 		(property "LCSC" "C49257"
-			(at 109.22 323.85 0)
+			(at 104.14 323.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15078,7 +15078,7 @@
 			)
 		)
 		(property "Supplier URL" "https://www.lcsc.com/product-detail/C49257.html"
-			(at 109.22 323.85 0)
+			(at 104.14 323.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23613,7 +23613,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 97.79 334.01 0)
+		(at 92.71 334.01 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -23623,7 +23623,7 @@
 		(dnp no)
 		(uuid "b8f2d42e-13cd-439a-8bcd-4271dbcf89f1")
 		(property "Reference" "#PWR022"
-			(at 97.79 334.01 0)
+			(at 92.71 334.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23634,7 +23634,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 97.79 339.09 0)
+			(at 92.71 339.09 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -23644,7 +23644,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 97.79 334.01 0)
+			(at 92.71 334.01 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -23654,7 +23654,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 97.79 334.01 0)
+			(at 92.71 334.01 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -23664,7 +23664,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 97.79 334.01 0)
+			(at 92.71 334.01 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
