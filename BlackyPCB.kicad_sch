@@ -7995,18 +7995,6 @@
 		)
 		(uuid "65f4cf57-29e0-4b65-8581-d8f8eb8141dd")
 	)
-	(text "J4    1 TX z MCU     2 RX do MCU     3 GND"
-		(exclude_from_sim no)
-		(at 147.32 284.48 0)
-		(effects
-			(font
-				(size 1.45 1.45)
-				(bold yes)
-			)
-			(justify left)
-		)
-		(uuid "6c3a1266-1df5-4bf4-9e24-825e2673ce46")
-	)
 	(text "VM, NTC i próg VDS"
 		(exclude_from_sim no)
 		(at 146.05 176.53 0)
@@ -8210,21 +8198,9 @@
 		)
 		(uuid "d0249b96-813b-48d1-9f63-72ab5da6b2d2")
 	)
-	(text "J5    1 PWM 3,3 V     2 i 3 GND"
-		(exclude_from_sim no)
-		(at 196.85 332.74 0)
-		(effects
-			(font
-				(size 1.4 1.4)
-				(bold yes)
-			)
-			(justify left)
-		)
-		(uuid "d57d0d03-1cdb-4ad6-b816-2ac58b854498")
-	)
 	(text "PA0 ≈ 2,11 V przy VM = 12 V. SCREF ≈ 0,29 V."
 		(exclude_from_sim no)
-		(at 147.32 234.95 0)
+		(at 146.812 238.252 0)
 		(effects
 			(font
 				(size 1.5 1.5)
