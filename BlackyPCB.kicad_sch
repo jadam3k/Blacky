@@ -8693,7 +8693,7 @@
 		(uuid "7303b4e2-f13f-4441-9f0f-6eef99d69360")
 	)
 	(junction
-		(at 64.77 303.53)
+		(at 64.77 300.99)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "79820d48-f8a7-4fb1-96ba-ee3812ccaf0a")
@@ -10298,7 +10298,7 @@
 	)
 	(wire
 		(pts
-			(xy 64.77 302.26) (xy 64.77 313.69)
+			(xy 64.77 299.72) (xy 64.77 313.69)
 		)
 		(stroke
 			(width 0)
@@ -11268,7 +11268,7 @@
 	)
 	(wire
 		(pts
-			(xy 64.77 303.53) (xy 83.82 303.53)
+			(xy 64.77 300.99) (xy 69.85 300.99)
 		)
 		(stroke
 			(width 0)
@@ -11525,6 +11525,16 @@
 			(type default)
 		)
 		(uuid "c314691e-8021-428b-843a-e4e55d528f06")
+	)
+	(wire
+		(pts
+			(xy 69.85 309.88) (xy 69.85 311.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c3272395-0a2f-4ae6-8677-23a63e56274c")
 	)
 	(wire
 		(pts
@@ -12165,6 +12175,16 @@
 			(type default)
 		)
 		(uuid "f1aa3d39-1ce2-46de-bcd9-2af42a54ea42")
+	)
+	(wire
+		(pts
+			(xy 69.85 300.99) (xy 69.85 302.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f1fa85c6-cb3c-4388-9914-01cd432db0ba")
 	)
 	(wire
 		(pts
@@ -20982,7 +21002,7 @@
 	)
 	(symbol
 		(lib_id "Blacky:C_100n_C1591")
-		(at 83.82 307.34 0)
+		(at 69.85 306.07 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -20992,7 +21012,7 @@
 		(dnp no)
 		(uuid "90c13a84-858d-4910-a6ba-13f84850a103")
 		(property "Reference" "C6"
-			(at 87.63 306.07 0)
+			(at 73.66 304.8 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -21003,7 +21023,7 @@
 			)
 		)
 		(property "Value" "100n"
-			(at 87.63 308.61 0)
+			(at 73.66 307.34 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -21014,7 +21034,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 83.82 307.34 0)
+			(at 69.85 306.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21026,7 +21046,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 83.82 307.34 0)
+			(at 69.85 306.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21038,7 +21058,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 83.82 307.34 0)
+			(at 69.85 306.07 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -21048,7 +21068,7 @@
 			)
 		)
 		(property "MPN" "CL10B104KB8NNNC"
-			(at 83.82 307.34 0)
+			(at 69.85 306.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21060,7 +21080,7 @@
 			)
 		)
 		(property "LCSC" "C1591"
-			(at 83.82 307.34 0)
+			(at 69.85 306.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21072,7 +21092,7 @@
 			)
 		)
 		(property "Supplier URL" "https://www.lcsc.com/product-detail/C1591.html"
-			(at 83.82 307.34 0)
+			(at 69.85 306.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21100,7 +21120,7 @@
 	)
 	(symbol
 		(lib_id "power:+3V3")
-		(at 64.77 302.26 0)
+		(at 64.77 299.72 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -21110,7 +21130,7 @@
 		(dnp no)
 		(uuid "96f40163-b8d7-4ad0-ae40-c2b7b89f2d91")
 		(property "Reference" "#PWR018"
-			(at 64.77 302.26 0)
+			(at 64.77 299.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21121,7 +21141,7 @@
 			)
 		)
 		(property "Value" "+3V3"
-			(at 64.77 297.18 0)
+			(at 64.77 294.64 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -21131,7 +21151,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 64.77 302.26 0)
+			(at 64.77 299.72 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -21141,7 +21161,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 64.77 302.26 0)
+			(at 64.77 299.72 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -21151,7 +21171,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 64.77 302.26 0)
+			(at 64.77 299.72 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -25853,7 +25873,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 83.82 311.15 0)
+		(at 69.85 311.15 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -25863,7 +25883,7 @@
 		(dnp no)
 		(uuid "f4e5d5e2-ea73-48da-ba53-cacfa515e34a")
 		(property "Reference" "#PWR019"
-			(at 83.82 311.15 0)
+			(at 69.85 311.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25874,7 +25894,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 83.82 316.23 0)
+			(at 69.85 316.23 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -25884,7 +25904,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 83.82 311.15 0)
+			(at 69.85 311.15 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -25894,7 +25914,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 83.82 311.15 0)
+			(at 69.85 311.15 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -25904,7 +25924,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 83.82 311.15 0)
+			(at 69.85 311.15 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
