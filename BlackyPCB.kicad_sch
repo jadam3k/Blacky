@@ -8161,7 +8161,7 @@
 		)
 		(uuid "add49350-8389-4763-ac06-8d36e74ae5dc")
 	)
-	(text "Pomiar prądu · OPAMP1"
+	(text "Pomiar prądu  OPAMP1"
 		(exclude_from_sim no)
 		(at 274.32 140.97 0)
 		(effects
