@@ -4,6 +4,8 @@ Blacky is a small 12 V controller for three-phase BLDC motors. The idea was to m
 
 The board is 55 × 46 mm and has four copper layers. It uses the STSPIN32G4 and has CAN, UART and a PWM input. The design target is 5 A RMS per phase.
 
+[Project journal](JOURNAL.md)
+
 | Front | Back |
 | --- | --- |
 | ![Blacky PCB](media/Blacky-3D.png) | ![Back of the PCB](media/Blacky-back.png) |
