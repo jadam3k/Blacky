@@ -5,10 +5,10 @@
 	(uuid "7d2a3c2d-1a56-453d-8e42-23732bc78210")
 	(paper "User" 560 383)
 	(title_block
-		(title "Blacky   /   BLDC 12 V")
+		(title "Blacky / BLDC 12 V")
 		(rev "0.2")
-		(comment 1 "STSPIN32G4    •    Sterowanie bezczujnikowe")
-		(comment 2 "Prototyp    /    Do weryfikacji na stanowisku")
+		(comment 1 "STSPIN32G4 / Sensorless control")
+		(comment 2 "3-phase motor controller")
 	)
 	(lib_symbols
 		(symbol "Blacky:C_100n_C1591"
@@ -7947,7 +7947,7 @@
 		)
 		(uuid "e8e7a0c8-a4ff-4fe0-8aa9-9f20c4f41cf7")
 	)
-	(text "Odsprzęganie 3,3 V"
+	(text "3.3 V decoupling"
 		(exclude_from_sim no)
 		(at 19.05 148.59 0)
 		(effects
@@ -7959,7 +7959,7 @@
 		)
 		(uuid "227d0f31-06eb-47c1-8d41-7d239afcb78a")
 	)
-	(text "UART 3,3 V"
+	(text "UART 3.3 V"
 		(exclude_from_sim no)
 		(at 146.05 250.19 0)
 		(effects
@@ -7983,7 +7983,7 @@
 		)
 		(uuid "5ec7b76a-33c1-4e56-91f2-c3195139a576")
 	)
-	(text "Faza V"
+	(text "Phase V"
 		(exclude_from_sim no)
 		(at 364.49 30.48 0)
 		(effects
@@ -7995,7 +7995,7 @@
 		)
 		(uuid "65f4cf57-29e0-4b65-8581-d8f8eb8141dd")
 	)
-	(text "VM, NTC i próg VDS"
+	(text "VM, NTC and VDS limit"
 		(exclude_from_sim no)
 		(at 146.05 176.53 0)
 		(effects
@@ -8007,7 +8007,7 @@
 		)
 		(uuid "6e6f54d8-f9dc-41f3-a637-ccab5abfa407")
 	)
-	(text "Pomiar prądu  OPAMP3"
+	(text "Current sense / OPAMP3"
 		(exclude_from_sim no)
 		(at 457.2 140.97 0)
 		(effects
@@ -8031,7 +8031,7 @@
 		)
 		(uuid "7b04e0f8-8466-4c19-a514-3127473aa3f8")
 	)
-	(text "Silnik BLDC"
+	(text "BLDC motor"
 		(exclude_from_sim no)
 		(at 406.4 229.87 0)
 		(effects
@@ -8043,7 +8043,7 @@
 		)
 		(uuid "7cc0f8f2-ae58-4175-a629-f4609fc3eae4")
 	)
-	(text "HSE, reset i BOOT0"
+	(text "HSE, reset and BOOT0"
 		(exclude_from_sim no)
 		(at 20.574 202.946 0)
 		(effects
@@ -8055,7 +8055,7 @@
 		)
 		(uuid "80ee3039-57f7-4d0f-9b6f-02a9c8e82382")
 	)
-	(text "Faza W"
+	(text "Phase W"
 		(exclude_from_sim no)
 		(at 455.93 30.48 0)
 		(effects
@@ -8091,7 +8091,7 @@
 		)
 		(uuid "903ebdba-9892-4485-b018-0fb161bfbfe9")
 	)
-	(text "Zasilanie 12 V"
+	(text "12 V input"
 		(exclude_from_sim no)
 		(at 19.05 30.48 0)
 		(effects
@@ -8103,7 +8103,7 @@
 		)
 		(uuid "a972dfc3-08e5-431e-900b-5881bf1b9bcf")
 	)
-	(text "LED stanu"
+	(text "Status LED"
 		(exclude_from_sim no)
 		(at 273.05 295.91 0)
 		(effects
@@ -8115,7 +8115,7 @@
 		)
 		(uuid "aaf77c7e-88cb-43fc-b23c-0db4dd645757")
 	)
-	(text "Faza U"
+	(text "Phase U"
 		(exclude_from_sim no)
 		(at 273.05 30.48 0)
 		(effects
@@ -8127,7 +8127,7 @@
 		)
 		(uuid "add49350-8389-4763-ac06-8d36e74ae5dc")
 	)
-	(text "Pomiar prądu  OPAMP1"
+	(text "Current sense / OPAMP1"
 		(exclude_from_sim no)
 		(at 274.32 140.97 0)
 		(effects
@@ -8139,7 +8139,7 @@
 		)
 		(uuid "b27b44dd-61c3-4230-875c-64c6b4a9fe1a")
 	)
-	(text "Przetwornica 8 V"
+	(text "8 V buck converter"
 		(exclude_from_sim no)
 		(at 19.05 95.25 0)
 		(effects
@@ -8151,7 +8151,7 @@
 		)
 		(uuid "c65974a6-fc98-4a0e-b734-d7b713d14b80")
 	)
-	(text "CAN 3,3 V"
+	(text "CAN 3.3 V"
 		(exclude_from_sim no)
 		(at 17.018 262.128 0)
 		(effects
@@ -8163,7 +8163,7 @@
 		)
 		(uuid "cb9d9e91-06c0-42bd-a206-cdaabe60ed27")
 	)
-	(text "Pomiar prądu  OPAMP2"
+	(text "Current sense / OPAMP2"
 		(exclude_from_sim no)
 		(at 365.76 140.97 0)
 		(effects
@@ -8175,7 +8175,7 @@
 		)
 		(uuid "cd1fcfc1-e5bb-4ad4-ac1e-2c8d93d8000b")
 	)
-	(text "Wejście PWM 3,3 V"
+	(text "PWM input 3.3 V"
 		(exclude_from_sim no)
 		(at 146.05 298.45 0)
 		(effects
@@ -8187,7 +8187,7 @@
 		)
 		(uuid "d0249b96-813b-48d1-9f63-72ab5da6b2d2")
 	)
-	(text "PA0 ≈ 2,11 V przy VM = 12 V. SCREF ≈ 0,29 V."
+	(text "PA0 ≈ 2.11 V at VM = 12 V. SCREF ≈ 0.29 V."
 		(exclude_from_sim no)
 		(at 146.812 238.252 0)
 		(effects
@@ -8198,7 +8198,7 @@
 		)
 		(uuid "da7f6b7f-ae17-41d7-bc3f-ef2b794d90e2")
 	)
-	(text "Programowanie SWD"
+	(text "SWD programming"
 		(exclude_from_sim no)
 		(at 273.05 229.87 0)
 		(effects

@@ -1,26 +1,28 @@
-# Blacky • BLDC 12 V • PCB po trasowaniu
+# Blacky PCB layout
 
-**55 × 46 mm · 4 warstwy · 85 elementów od góry · 4 otwory M2**
+**55 × 46 mm · 4 layers · 85 parts · 4 M2 holes**
 
-Złącze J2 ma od góry kolejność W, V, U. [Mapa elementów](Blacky-layout.html) pozwala wyszukać oznaczenie i podświetlić pola wybranej sieci. [Opis układu](Blacky.md) zawiera założenia elektryczne.
+J2 has motor phases W, V and U from top to bottom. Open the [pin map](Blacky-layout.html) to find a part or a net. See the [hardware notes](Blacky.md) for more about the circuit.
 
-## Rozkład miedzi
+## Copper layers
 
-| Warstwa | Funkcja |
-|---|---|
-| F.Cu | Elementy, mostek trójfazowy, zasilanie, lokalne odsprzęganie, sygnały i boczniki |
-| In1.Cu | Płaszczyzna odniesienia GND bez ścieżek sygnałowych |
-| In2.Cu | Strefy VM i +3V3 oraz wybrane połączenia sygnałowe |
-| B.Cu | Sygnały, w tym pomiary prądu, dodatkowa miedź faz U/V/W i powrót GND przy wejściu |
+| Layer | Use |
+| --- | --- |
+| F.Cu | Parts, half bridges, power, decoupling, signals and shunts |
+| In1.Cu | GND plane |
+| In2.Cu | VM and +3V3 planes, some signals |
+| B.Cu | Signals, current sense, extra phase copper and input ground return |
 
-W projekcie jest 529 odcinków ścieżek, 30 stref i 317 przelotek. Zachowano wszystkie 224 wcześniejsze przelotki. Przesunięto 41 z nich, w tym 14 ze 173 przelotek należących do czterech grup ViaStitcher. Po regeneracji grup należy ponownie sprawdzić odstępy. Położenie niektórych drobnych elementów zmieniono, aby ułatwić wyjście z U1.
+The board has 529 track segments, 30 copper zones and 317 vias. Four ViaStitcher groups connect copper on different layers. Check clearances after refilling the groups.
 
-## Kontrola projektu
+## KiCad checks
 
-KiCad 10.0.6 po ponownym wypełnieniu stref wykazał 0 naruszeń aktywnych reguł, 0 brakujących połączeń i 0 różnic względem schematu. Niezależne porównanie przypisania 289 pól elektrycznych z listą sieci potwierdziło zgodność.
+KiCad 10.0.6 checked the board with all zones filled. The repository version has zero DRC violations, zero unconnected pads and zero schematic and PCB differences. All 289 electrical pad connections match the netlist.
 
-## Przed produkcją
+## Power stage
 
-- Oddzielne odgałęzienia SH_U, SH_V i SH_W prowadzą od boczników. Odniesienie przy R18, R20 i R22 korzysta ze wspólnej masy. Układ nie ma pełnego czteroprzewodowego pomiaru Kelvina. Na prototypie sprawdź przesunięcie zera i zakłócenia pomiaru w czasie przełączania mostka.
-- 5 A RMS na fazę to cel projektu. Sprawdź przewężenia miedzi, spadki napięć i nagrzewanie złączy, mostka oraz boczników. DRC nie ocenia obciążalności ani temperatury.
-- Potwierdź z producentem stos warstw, impedancję pary CAN i technologię przelotek. Sprawdź drogi powrotne przy podziale VM i +3V3, pastę pól termicznych oraz dostęp do śrub złączy. Impedancja i kompatybilność elektromagnetyczna pozostają niezweryfikowane.
+- SH_U, SH_V and SH_W have separate sense lines. R18, R20 and R22 share ground. Check the current offset and noise from switching.
+- The target is 5 A RMS per phase. Check narrow copper paths, voltage drop and the temperature of the terminals, bridges and shunts.
+- Confirm the layer stack, CAN impedance and via sizes with the PCB maker. Check signal returns across the VM and +3V3 split, thermal pad paste and access to the terminal screws.
+
+DRC checks layout geometry. The current rating, temperature and EMC need further checks.

@@ -657,7 +657,7 @@
     "top_level_sheets": [
       {
         "filename": "BlackyPCB.kicad_sch",
-        "name": "Główny",
+        "name": "Main",
         "uuid": "7d2a3c2d-1a56-453d-8e42-23732bc78210"
       }
     ],
@@ -667,7 +667,7 @@
   "sheets": [
     [
       "7d2a3c2d-1a56-453d-8e42-23732bc78210",
-      "Główny"
+      "Main"
     ]
   ],
   "text_variables": {},
