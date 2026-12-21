@@ -26,6 +26,10 @@ The board is 55 × 46 mm and has four copper layers. It uses the STSPIN32G4 and 
 
 Six MOSFETs control the three motor phases. Three shunt resistors help the STSPIN32G4 measure the current. The motor connects to the three screw terminals on the right. Power comes in through J1. The other connectors are for control and programming.
 
+## Programming
+
+I decided to leave the firmware out of this project. I want Blacky to be useful for different motors and projects. You can write your own firmware and upload it to the board through SWD.
+
 ## Bill of materials
 
 | References | Qty | Value | Manufacturer part | LCSC | USD/part | LCSC order qty | Price tier | In stock |
