@@ -1,145 +1,150 @@
-# Blacky devlog
+# Blacky journal :P
 
-*Retrospective notes. The dates are rough stage labels and the times are estimates.*
+I wanted a small 12 V controller for a motor with just three wires. I also wanted to try different ways to control it, so I kept PWM, UART and CAN on the board.
 
-## December 10 - Getting started
+The circuit pictures below are details from the finished schematic. The PCB pictures come from saved versions of the layout.
 
-I wanted to make a small BLDC controller for 12 V motors, mostly because it would be nice to have one board I can use in different projects.
+## Picking the controller
 
-I started with the STSPIN32G4. It has an STM32 and a three-phase gate driver inside, which is really useful for a small board. I chose the AON7418 MOSFETs and the other parts from LCSC, then got them into KiCad.
+The first choice was how much to fit on one chip. The STSPIN32G4 has an STM32 and a gate driver inside. That leaves six MOSFETs outside the chip, two for each motor phase.
 
-Here are the parts before I connected everything.
+Finding the parts took an extra step. EasyEDA stopped the import after 24 parts. The 18 µH inductor had a part number but no symbol or footprint in the import library. L1 now uses a footprint from the local Blacky library.
 
-![First component sheet](media/journal/01-components.png)
+[Parts list](BOM.csv)
 
-**~1.5 h**
+**Time spent** 1 h 30 min
 
-## December 11 - Power supply
+## From 12 V to the logic supply
 
-I wanted to run this from a normal 12 V supply. I added a fuse, a TVS diode and two 220 µF capacitors on the input.
+I started at J1. The input goes through a 5 A fuse. D2 and the two 220 µF capacitors sit across the supply after the fuse.
 
-The STSPIN32G4 already has most of the power supply circuit inside. I just needed to add the parts around the 8 V buck converter and the capacitors for 3.3 V. I went with an 18 µH inductor.
+![J1, fuse, TVS diode and input capacitors](media/journal/details/input.png)
 
-![Power supply schematic](media/journal/02-power.png)
+There are two more voltages to keep track of. L1, D1 and C13 are part of the 8 V supply. The logic runs at 3.3 V. I put its capacitors together on the drawing so the values are easy to check.
 
-**~2 h**
+![8 V converter and 3.3 V capacitors](media/journal/details/rails.png)
 
-## December 12 - Motor phases
+**Time spent** 15 min
 
-Now for the actual motor driver.
+## One motor phase
 
-Each output needs two MOSFETs and I also wanted to measure the current in all three phases. I used 5 mΩ shunts and the OPAMPs in the STSPIN32G4. Most of the work here was getting one phase right and then repeating it for U, V and W.
+Here is phase U. Q1 connects the motor wire to VM. Q2 connects it to the 5 mΩ resistor R1. The circuit below R1 sends the current reading to the first op-amp in U1.
 
-I'm aiming for 5 A RMS per phase. It will be interesting to see how much current this small board can actually handle.
+![Phase U and its current measurement circuit](media/journal/details/phase.png)
 
-![One half bridge and its current sense circuit](media/journal/03-half-bridge.png)
+V and W use the same circuit. Keeping the parts in the same order makes it easier to spot a wrong label when comparing the three phases.
 
-**~2.5 h**
+**Time spent** 20 min
 
-## December 14 - The MCU and IO
+## What the MCU reads
 
-I added the crystal, reset and BOOT0, as well as voltage and temperature readings.
+The supply can reach 12 V, so it needs a divider before the ADC. R29 and R30 bring 12 V down to about 2.11 V. RT1 is for temperature. The last pair of resistors sets the SCREF voltage.
 
-![Controller schematic](media/journal/04-controller.png)
+![Bus voltage, thermistor and SCREF](media/journal/details/sensing.png)
 
-I also wanted CAN, UART and a PWM input on the board. I used the SN65HVD230 for CAN and left the termination resistor optional. There are two SWD headers for programming with an ST-Link.
+**Time spent** 1 h
 
-Having to think about the pinout while placing so many labels is a bit annoying, but the communication part is fairly simple now :)
+## Clock and programming
 
-<!-- SCREENSHOT: CAN, UART, PWM and SWD in the schematic editor -->
+The 16 MHz crystal uses two 12 pF capacitors. Reset and BOOT0 sit next to it on the sheet.
 
-**~2.5 h**
+![Clock, reset and boot circuits](media/journal/details/clock.png)
 
-## December 14 - Schematic done
+The programming pins are split across two headers. SWDIO is on J6, but the clock and reset are on J7. I added the pin order under both connectors.
 
-Everything is connected. I moved a few blocks around, reduced the spacing and changed the section names so the whole thing is easier to read.
+![J6 and J7 pin order](media/journal/details/debug.png)
 
-The three phase circuits look the same, which makes the current sense part much easier to check. The current schematic has 0 ERC errors.
+**Time spent** 20 min
 
-![Full schematic](media/journal/06-schematic.png)
+## Three ways to connect
 
-[Full PDF](media/BlackyPCB-schematic.pdf)
+J4 is for serial data. J5 takes a PWM signal. They look similar, but pin 2 is RX on J4 and ground on J5.
 
-**~1.5 h**
+![UART and PWM headers](media/journal/details/serial.png)
 
-## December 15 - Placement
+CAN needs a transceiver, so J3 goes through U2. The cross on R38 means it is left off by default. It is an option for the end of the bus.
 
-Finally time to work on the PCB.
+![CAN transceiver and optional termination](media/journal/details/can.png)
 
-I decided to go with four layers and an outline of 55 x 46 mm. The three motor outputs are on the right, with the six MOSFETs next to them. I put the power input on the top edge and the MCU in the middle-left. Most of the IO fits on the left and bottom edges.
+**Time spent** 40 min
 
-<!-- SCREENSHOT: first placement, before routing -->
+## Checking the complete schematic
 
-There are a lot of small parts around U1. I got everything inside the outline, but I still wanted to move some of it before routing.
+The first drawing had a lot of empty space around the symbols. In this version the power circuits are on the left, U1 is in the middle and the three motor phases line up on the right.
 
-**~3.5 h**
+![STSPIN32G4 pin assignments](media/journal/details/controller.png)
 
-## December 16 - Fixing the placement
+The first ERC run on a copy gave 10 warnings. The copy was missing the footprint table and the local Blacky footprints. After adding them back, ERC showed zero errors and zero warnings with the project settings.
 
-I changed a few of the parts around the MCU. C17 moved closer to the VM pin and I moved C9, C10 and C11 to give the bootstrap connections more room.
+![Complete Blacky schematic](media/journal/details/full.png)
 
-I also turned a few resistors and changed the spacing around the crystal and current sense parts. Small changes like these make a pretty big difference later when routing.
+[Open the PDF](media/BlackyPCB-schematic.pdf) · [ERC report](Boards/BlackyPCB/docs/ERC.txt)
 
-<!-- SCREENSHOT: updated placement with the same board outline -->
+**Time spent** 1 h
 
-<!-- SCREENSHOT: closer view around U1 after moving the parts -->
+## First placement
 
-The size stayed at 55 x 46 mm, which I'm happy with.
+The board is 55 × 46 mm. The power cable comes in at the top and the three motor wires leave on the right. That gave the six MOSFETs a place close to J2. The small headers fit along the left and bottom edges.
 
-**~2 h**
+![First saved layout before routing](media/journal/details/placement.png)
 
-## December 17 - Starting the routing
+**Time spent** 1 h 30 min
 
-I started with the power connections on F.Cu, especially around the MOSFETs and the motor terminals. There are large copper areas for the three phases and shorter tracks for the gate and supply connections.
+## Making room around U1
 
-<!-- SCREENSHOT: earlier F.Cu routing -->
+The tight spot was the right side of U1. In the first layout C9, C10 and C11 formed a straight column. Moving C9 up, turning C10 by 90 degrees and moving C11 down opened space between them. C17 also moved to the right, just above U1.
 
-I then routed more of the tracks around U1. Some of the small signal tracks need to go to other layers because there isn't much room between the pads.
+| First placement | After moving the capacitors |
+| --- | --- |
+| ![First U1 placement](media/journal/details/before.png) | ![Updated U1 placement](media/journal/details/after.png) |
 
-<!-- SCREENSHOT: finished F.Cu routing -->
+**Time spent** 15 min
 
-**~3.5 h**
+## Front copper
 
-## December 18 - Ground plane
+The short gate tracks and the wide paths to the motor share the top layer. The biggest change between these two saved layouts is around J2. The rows of small holes are vias that join copper on different layers.
 
-The second layer is a GND plane. I filled the zone and checked that ground was connected across the board. This was quite quick compared to routing all the signals.
+| First routed version | Final phase connections |
+| --- | --- |
+| ![Earlier phase routing](media/journal/details/front-draft.png) | ![Updated phase routing](media/journal/details/front.png) |
 
-<!-- SCREENSHOT: In1.Cu ground plane -->
+**Time spent** 2 h
 
-**~15 min**
+## Inside the board
 
-## December 19 - Power plane
+These are the two inner layers of the finished board. The ground plane covers almost the whole board. On the power layer, the split between VM and 3.3 V bends around the controller. A few signals also pass through this area.
 
-I split In2.Cu between VM and 3.3 V. It also has a few short signal traces where I needed to change layers.
+| L2 · Ground | L3 · Power and signals |
+| --- | --- |
+| ![In1.Cu ground plane](media/journal/details/ground.png) | ![In2.Cu power areas](media/journal/details/power.png) |
 
-<!-- SCREENSHOT: In2.Cu power areas -->
+**Time spent** 25 min
 
-**~30 min**
+## Back copper
 
-## December 19 - Back copper
+The longer signal tracks run around the left side and under U1. On the right, the three blue areas at J2 line up with the rows of vias on the front.
 
-Most of the remaining signals could fit on the bottom layer, including the lines from the current shunts. I added some extra copper for the phase outputs and moved a few stitching vias to make space for the traces.
+![Bottom layer viewed from above](media/journal/details/back.png)
 
-<!-- SCREENSHOT: B.Cu routing and copper zones -->
+**Time spent** 30 min
 
-At this point the layout was finally connected. Pretty nice to see all the ratlines gone :)
+## Final check
 
-**~3 h**
+The earlier routed file had 144 vias. The last one has 317. The board outline stayed the same.
 
-## December 20 - Finished
+![Top layer of the finished layout](media/journal/details/top.png)
 
-I went through the DRC results and the final board. KiCad shows zero violations, zero unconnected pads and zero PCB and schematic differences in the finished project.
+KiCad found no unconnected pads or differences between the board and the schematic. The [DRC report](Boards/BlackyPCB/docs/DRC.txt) lists the checks that were turned off.
 
-The board is 55 x 46 mm with four layers and 85 components. I really like the black solder mask with the white connector labels.
-
-![Finished Blacky](media/journal/14-finished-angle.png)
+![Blacky in the 3D viewer](media/journal/14-finished-angle.png)
 
 | Front | Back |
 | --- | --- |
-| ![Front view](media/journal/13-finished-top.png) | ![Back view](media/journal/15-finished-back.png) |
+| ![Front render](media/journal/13-finished-top.png) | ![Back render](media/journal/15-finished-back.png) |
 
-**~1 h 15 min**
+**Time spent** 1 h
 
 ---
 
-**Total estimated time ~24 h**
+
+**Total time logged** 10 h 45 min

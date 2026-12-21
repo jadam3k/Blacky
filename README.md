@@ -4,7 +4,7 @@ Blacky is a small 12 V controller for three-phase BLDC motors. The idea was to m
 
 The board is 55 × 46 mm and has four copper layers. It uses the STSPIN32G4 and has CAN, UART and a PWM input. The design target is 5 A RMS per phase.
 
-[Project journal](JOURNAL.md)
+[Project journal](JOURNAL.md) · [Hardware notes](Boards/BlackyPCB/Blacky.md)
 
 | Front | Back |
 | --- | --- |
@@ -22,15 +22,29 @@ The board is 55 × 46 mm and has four copper layers. It uses the STSPIN32G4 and 
 
 ![Blacky schematic](media/BlackyPCB.svg)
 
-[KiCad project](Boards/BlackyPCB/BlackyPCB.kicad_pro) · [Schematic PDF](media/BlackyPCB-schematic.pdf) · [BOM](BOM.csv) · [Gerbers](Boards/BlackyPCB/production/BlackyPCB.zip) · [DRC report](Boards/BlackyPCB/docs/DRC.txt)
+[KiCad project](Boards/BlackyPCB/BlackyPCB.kicad_pro) · [PCB source](Boards/BlackyPCB/BlackyPCB.kicad_pcb) · [Schematic source](Boards/BlackyPCB/BlackyPCB.kicad_sch) · [Schematic PDF](media/BlackyPCB-schematic.pdf) · [BOM](BOM.csv) · [Gerbers](Boards/BlackyPCB/production/BlackyPCB.zip) · [ERC report](Boards/BlackyPCB/docs/ERC.txt) · [DRC report](Boards/BlackyPCB/docs/DRC.txt)
 
 ## How it works
 
 Six MOSFETs control the three motor phases. Three shunt resistors help the STSPIN32G4 measure the current. The motor connects to the three screw terminals on the right. Power comes in through J1. The other connectors are for control and programming.
 
-## Programming
+## Connections
 
-I decided to leave the firmware out of this project. I want Blacky to be useful for different motors and projects. You can write your own firmware and upload it to the board through SWD.
+| Connector | Pin 1 | Pin 2 | Pin 3 |
+| --- | --- | --- | --- |
+| J1 - DC input | +12 V | GND | |
+| J2 - Motor | U | V | W |
+| J3 - CAN | CANH | CANL | GND |
+| J4 - UART | TX | RX | GND |
+| J5 - PWM input | PWM | GND | GND |
+| J6 - SWD | VTref (3.3 V) | SWDIO | GND |
+| J7 - SWD | SWCLK | NRST | GND |
+
+Use a 12 V DC supply with a current limit and a three-wire BLDC motor. J4 and J5 use 3.3 V logic. J6 and J7 connect to an SWD programmer. Fit R38 if the board is at the end of the CAN bus.
+
+## Firmware
+
+Blacky needs firmware to run a motor. I left it out so you can choose how to control your motor. You can write your own code for the STSPIN32G4 and upload it through SWD using J6 and J7.
 
 ## Bill of materials
 
@@ -73,8 +87,10 @@ I decided to leave the firmware out of this project. I want Blacky to be useful 
 
 Prices and stock checked on December 21, 2026. Shipping, tax and PCB costs are separate.
 
+The BOM covers the PCB components. The motor and DC supply depend on the setup.
+
 [Download BOM.csv](BOM.csv)
 
 ## About this project
 
-I used AI to help with English translations and finding components.
+I used AI to help find parts, translate text, prepare and revise the KiCad schematic and PCB routing, and write project documentation.
