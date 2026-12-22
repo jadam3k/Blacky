@@ -4,7 +4,20 @@ Blacky is a small 12 V controller for three-phase BLDC motors. The idea was to m
 
 The board is 55 × 46 mm and has four copper layers. It uses the STSPIN32G4 and has CAN, UART and a PWM input. The design target is 5 A RMS per phase.
 
-[Project journal](JOURNAL.md) · [Hardware notes](Boards/BlackyPCB/Blacky.md)
+[Project journal](JOURNAL.md) · [KiCad save history](https://github.com/jadam3k/Blacky/commits/kicad-history/)
+
+<details>
+<summary>Five steps from the KiCad archive · December 15, 2026</summary>
+
+The first saved schematic already has wires. These are the original KiCad saves. Use the files on `main` for the latest board.
+
+1. [20:46 · First saved schematic](https://github.com/jadam3k/Blacky/tree/982db7aa6aa471ce7708d491a397f5763c935217)
+2. [21:02 · Board layout before routing](https://github.com/jadam3k/Blacky/tree/d6d3d9b2ab400882ab23990f9baf9b49b5c06d23)
+3. [21:04 · More vias on the board](https://github.com/jadam3k/Blacky/tree/1d46311e0b43d42b785542ffc13c48651e7cb640)
+4. [21:23 · Routed board with 317 vias](https://github.com/jadam3k/Blacky/tree/5195770faadc9f7764076245ed0867a6f17dc486)
+5. [22:38 · Shorter notes on the schematic](https://github.com/jadam3k/Blacky/tree/aaa5195c0295181fad115e24aaad65dbc07c6408)
+
+</details>
 
 | Front | Back |
 | --- | --- |
